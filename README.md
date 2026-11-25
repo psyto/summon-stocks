@@ -4,8 +4,8 @@
 
 **Try it: [summon.fabrknt.com](https://summon.fabrknt.com)** (Base Sepolia only, test USDC; signing an intent is free and needs no gas) · **[Demo video, 6 min](docs/demo/summon-demo.mp4)**
 
-Coinbase has registered 415 tokenized stocks (B20) on Base. 325 of them have never been minted (2026-11-21), and some
-that were minted (DJT, AMC, GME) have no pool to trade in.
+Coinbase has registered 425 tokenized stocks (B20) on Base. 287 of them have never been minted (2026-11-25), and some
+that were minted (DJT, AMC, RIVN) have no pool to trade in.
 
 Summon is a primary-market primitive for tokenized stocks. Committed demand becomes a fill and a pool only
 when the stock's market conditions hold onchain. The round contract checks them at every auction start and
@@ -36,7 +36,7 @@ session is closed.
 
 ## Why it matters
 
-- **For issuers:** 325 registered stocks have no supply. A funded Summon round is a demand signal any
+- **For issuers:** 287 registered stocks have no supply. A funded Summon round is a demand signal any
   issuer can read: these backers have committed this much USDC to this ticker, and they are waiting for a
   fill.
 - **For Base:** stocks reach Base in order of demand. Each one arrives with a pool, and its backers are
@@ -142,13 +142,13 @@ checks these policies before every fill and claim.
 
 Reproduce them with `python3 scripts/count_b20.py`. It reads public APIs and needs no keys.
 
-| | 2026-11-07 | 2026-11-21 |
-|---|---|---|
-| B20 tokenized stocks registered | 298 | 415 |
-| minted (supply > 0) | 71 | 90 |
-| never minted | 227 | 325 |
-| with a Pyth US equity feed | 213 | 252 |
-| never minted, with a Pyth feed (Summon can open a round) | 154 | 175 |
+| | 2026-11-07 | 2026-11-21 | 2026-11-25 |
+|---|---|---|---|
+| B20 tokenized stocks registered | 298 | 415 | 425 |
+| minted (supply > 0) | 71 | 90 | 138 |
+| never minted | 227 | 325 | 287 |
+| with a Pyth US equity feed | 213 | 252 | 255 |
+| never minted, with a Pyth feed (Summon can open a round) | 154 | 175 | 141 |
 
 The same stocks elsewhere (read 2026-11-08 from public sources, no keys). Of the 227 never minted on B20 then:
 - 80 are stock tokens on Robinhood Chain (212 tokens from its `StockFactory`
