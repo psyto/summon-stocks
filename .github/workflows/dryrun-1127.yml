@@ -10,6 +10,11 @@ on:
     - cron: "0 14 27 11 *"
     - cron: "30 14 27 11 *"
   workflow_dispatch:
+    inputs:
+      test_record:
+        description: "only test the record job now: 30 s of the open DELL round, no summoning"
+        type: boolean
+        default: false
 
 concurrency:
   group: summon
@@ -28,7 +33,7 @@ jobs:
       - name: Wait for 10:00 New York (2026-11-27 only)
         id: wait
         run: |
-          if [ "$(TZ=America/New_York date +%F)" != 2026-11-27 ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "${{ inputs.test_record }}" = true ] || [ "$(TZ=America/New_York date +%F)" != 2026-11-27 ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           at=$(TZ=America/New_York date -d "10:00" +%s)
           end=$(TZ=America/New_York date -d "10:30" +%s)
           now=$(date +%s)
@@ -66,3 +71,44 @@ jobs:
       - name: Guard log
         if: always() && steps.wait.outputs.skip != 'true'
         run: tail -40 guard.log || true
+
+  # Films the dry run from the live page (the recorder's "live" part sends nothing), as the rehearsal of the
+  # 12-01 filming; the mp4 is a run artifact. Its failure never touches the summoning job.
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      DEMO_MNEMONIC: ${{ secrets.DEMO_MNEMONIC }}
+    steps:
+      - name: Wait for 09:55 New York (2026-11-27 only)
+        id: wait
+        run: |
+          if [ "${{ inputs.test_record }}" = true ]; then exit 0; fi
+          if [ "$(TZ=America/New_York date +%F)" != 2026-11-27 ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          at=$(TZ=America/New_York date -d "09:55" +%s)
+          end=$(TZ=America/New_York date -d "10:30" +%s)
+          now=$(date +%s)
+          if [ "$now" -ge "$end" ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$now" -lt "$at" ]; then sleep $(( at - now )); fi
+      - uses: actions/checkout@v4
+        if: steps.wait.outputs.skip != 'true'
+      - uses: actions/setup-node@v4
+        if: steps.wait.outputs.skip != 'true'
+        with:
+          node-version: 24
+      - name: Install
+        if: steps.wait.outputs.skip != 'true'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          cd web && npm ci
+      - name: Record the live page
+        if: steps.wait.outputs.skip != 'true'
+        run: |
+          if [ "${{ inputs.test_record }}" = true ]; then t=DELL m=0.5; else t=EBAY m=60; fi
+          cd web && BASE_URL=https://summon.fabrknt.com TICKER=$t LIVE_MINUTES=$m npx tsx e2e/demo.video.mts live ../live-ebay.mp4
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.wait.outputs.skip != 'true'
+        with:
+          name: live-ebay
+          path: live-ebay.mp4
+          if-no-files-found: ignore

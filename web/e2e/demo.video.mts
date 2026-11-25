@@ -17,12 +17,13 @@
  *   closed   <out.mp4>   (round filled, US market closed) the same pool charges 1.00%; alice buys
  *   unwind   <out.mp4>   (LP lock over) the backers' pool is taken apart; alice claims her share
  *   me       <out.mp4>   alice's My summons: every round she backed and what each needs from her next
+ *   live     <out.mp4>   (BASE_URL=https://summon.fabrknt.com, before 10:00 New York) watches the scheduled summoning, captioned by state
  *   join     <out.mp4> <part.mp4>...
  *
  * TICKER picks the demo stock (default RDDT). Run from web/: npx tsx e2e/demo.video.mts <part> <out.mp4>
  */
 import { execFileSync } from "node:child_process";
-import { readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import puppeteer, { type ElementHandle, type Page } from "puppeteer";
 import { createPublicClient, createWalletClient, http, parseAbi, type Hex } from "viem";
 import { generatePrivateKey, mnemonicToAccount, privateKeyToAccount, type LocalAccount } from "viem/accounts";
@@ -33,7 +34,7 @@ import { latestRound } from "../worker/rounds";
 const BASE = process.env.BASE_URL ?? "http://localhost:8790";
 const RPC = process.env.BASE_SEPOLIA_RPC ?? "https://sepolia.base.org";
 const [part, out = "", ...rest] = process.argv.slice(2);
-if (!part) throw new Error("usage: demo.video.mts <title|now|register|trust|pledge|wait|auction|trade|split|closed|unwind|me|join> <out.mp4> ...");
+if (!part) throw new Error("usage: demo.video.mts <title|now|register|trust|pledge|wait|auction|trade|split|closed|unwind|me|live|join> <out.mp4> ...");
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 if (part === "join") {
@@ -52,7 +53,7 @@ if (!out) throw new Error("an output .mp4 is needed");
 // ------------------------------------------------------------------ chain and keys (Node side)
 
 const dotenv = Object.fromEntries(
-  readFileSync(new URL("../../.env", import.meta.url), "utf8")
+  (existsSync(new URL("../../.env", import.meta.url)) ? readFileSync(new URL("../../.env", import.meta.url), "utf8") : "")
     .split("\n")
     .map((l) => /^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/.exec(l))
     .filter((m) => m !== null)
@@ -127,7 +128,7 @@ async function rpc(method: string, paramsJson: string): Promise<string> {
 
 // ------------------------------------------------------------------ the browser
 
-const browser = await puppeteer.launch({ headless: true, defaultViewport: { width: 1440, height: 900, deviceScaleFactor: 1 }, args: ["--lang=en-US"] });
+const browser = await puppeteer.launch({ headless: true, defaultViewport: { width: 1440, height: 900, deviceScaleFactor: 1 }, args: ["--lang=en-US", ...(process.env.CI ? ["--no-sandbox"] : [])] });
 const page = await browser.newPage();
 // the market's own clock, whatever the recording machine's
 await page.emulateTimezone("America/New_York");
@@ -625,6 +626,42 @@ try {
         await moveToSel(".position");
         await sleep(4000);
       }
+    } else if (part === "live") {
+      // Watches a summoning that the scheduled job runs (the page sends nothing): start it before 10:00 New
+      // York with BASE_URL=https://summon.fabrknt.com. Waits for the stock's round if the job has yet to open
+      // it, captions each state as the chain reaches it, and stops 20 s after the fill (or after LIVE_MINUTES).
+      const STATES = ["Open", "Funded", "Auction", "Filled", "Expired"] as const;
+      const lines: Record<string, string> = {
+        Open: `Live: the ${TICKER} summoning, run by a scheduled job with no one at the keyboard. Backers pledge the rest of the target.`,
+        Funded: "Funded. At 10:00 New York the auction starts by itself.",
+        Auction: "The auction is on: the spread a fill pays climbs until a holder of the stock fills.",
+        Filled: "Filled at the live price. The round opened a Uniswap v4 pool that its backers own.",
+      };
+      const endBy = Date.now() + Number(process.env.LIVE_MINUTES ?? "40") * 60_000;
+      const stateOf = async (r: Hex) => STATES[Number(await pc.readContract({ address: r, abi: roundAbi, functionName: "state" }))]!;
+      let round = await roundOf();
+      while ((round === "0x0000000000000000000000000000000000000000" || ["Filled", "Expired"].includes(await stateOf(round))) && Date.now() < endBy) {
+        await sleep(5000);
+        round = await roundOf();
+      }
+      if (round === "0x0000000000000000000000000000000000000000") throw new Error(`no round for ${TICKER} before LIVE_MINUTES ran out`);
+      await start(`${BASE}/#/round/${round}`, ".rp__stage");
+      await record();
+      let last = "";
+      let filledAt = 0;
+      while (Date.now() < endBy) {
+        const s = await stateOf(round);
+        if (s !== last) {
+          last = s;
+          console.log("state".padEnd(28), s, new Date().toISOString());
+          await caption(lines[s] ?? "");
+          if (s === "Filled") filledAt = Date.now();
+          if (s === "Expired") break;
+        }
+        if (filledAt && Date.now() - filledAt > 20_000) break;
+        await sleep(3000);
+      }
+      if (!filledAt) console.error(`not filled; last state ${last}`);
     } else {
       throw new Error(`unknown part ${part}`);
     }
