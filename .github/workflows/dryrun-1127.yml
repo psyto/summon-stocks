@@ -72,7 +72,7 @@ jobs:
         if: always() && steps.wait.outputs.skip != 'true'
         run: tail -40 guard.log || true
 
-  # Films the dry run from the live page (the recorder's "live" part sends nothing), as the rehearsal of the
+  # Films the dry run from the page (the recorder's "live" part sends nothing), as the rehearsal of the
   # 12-01 filming; the mp4 is a run artifact. Its failure never touches the summoning job.
   record:
     runs-on: ubuntu-latest
@@ -106,7 +106,12 @@ jobs:
         if: steps.wait.outputs.skip != 'true'
         run: |
           if [ "${{ inputs.test_record }}" = true ]; then t=DELL m=0.5; else t=EBAY m=60; fi
-          cd web && BASE_URL=https://summon.fabrknt.com TICKER=$t LIVE_MINUTES=$m npx tsx e2e/demo.video.mts live ../live-ebay.mp4
+          # summon.fabrknt.com refuses US addresses (GitHub's runners), so the page is served here by wrangler,
+          # reading the same chain; GEO_BLOCK=off as in local development
+          cd web && printf 'GEO_BLOCK=off\n' > .dev.vars && npm run build
+          nohup npx wrangler dev --port 8790 > wrangler.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf http://localhost:8790/ > /dev/null && break; sleep 2; done
+          BASE_URL=http://localhost:8790 TICKER=$t LIVE_MINUTES=$m npx tsx e2e/demo.video.mts live ../live-ebay.mp4
       - uses: actions/upload-artifact@v4
         if: always() && steps.wait.outputs.skip != 'true'
         with:
