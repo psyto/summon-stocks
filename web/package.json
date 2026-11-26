@@ -7,7 +7,7 @@
     "build": "tsc --noEmit && vite build",
     "worker": "wrangler dev --port 8787",
     "og": "tsx scripts/og.mts",
-    "deploy": "vite build && tsx scripts/og.mts && wrangler deploy",
+    "deploy": "node -e \"if (+process.versions.node.split('.')[0] < 22) { console.error('deploy needs Node 22+: on 18.16 wrangler leaves every file in a subfolder (assets/, og/) out of the upload and the page goes blank'); process.exit(1) }\" && vite build && tsx scripts/og.mts && wrangler deploy",
     "test:worker": "tsx worker/worker.test.ts",
     "telegram": "tsx scripts/telegram.mts"
   },
