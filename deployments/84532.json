@@ -65,6 +65,12 @@
       "symbol": "sSMCI",
       "address": "0xb200000000000000000000C2E81e49048b298E5B",
       "priceId": "0x8f34132a42f8bb7a47568d77a910f97174a30719e16904e9f2915d5b2c6c2d52"
+    },
+    {
+      "ticker": "IBM",
+      "symbol": "sIBM",
+      "address": "0xB2000000000000000000003476029514f5A876b0",
+      "priceId": "0xcfd44471407f4da89d469242546bb56f5c626d5bef9bd8b9327783065b43c3ef"
     }
   ]
 }
