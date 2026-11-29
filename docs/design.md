@@ -1,5 +1,8 @@
 # Summon web: design plan (2026-11-07)
 
+The counts below are 2026-11-07's (227 of 298). The live register reads the current snapshot (425
+registered, 287 never minted on 2026-11-25); see the README's "The numbers".
+
 ## Subject, audience, job
 - Subject: tokenized stocks that are registered on Base but have never been issued, and the rounds that
   bring them on.

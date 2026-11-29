@@ -5,7 +5,7 @@ at a set time (5.1), round terms and replacement (2a), and an issuer pause that 
 bounds and the auction-start cutoff after r6 (2a). r4
 (2026-11-08) was r3 plus a pool that knows the stock's market (5.5, 5.5a) and US session edges (5.2 item 9). r3 was r2 answering docs/reviews/001-spec-r1-claude.md, plus two decisions
 made while implementing it (section 2a). Prepared for Base "Stocksmaxxing",
-track Programmable Stock Markets, submission 2026-12-05. Testnet only.
+track Programmable Stock Markets, submission due 2026-12-12 23:59 UTC (moved from 12-05; checked 2026-11-25). Testnet only.
 
 ## 1. Why
 
@@ -269,7 +269,7 @@ the 1% spread cap, Codex r8 #3), and `U_f = P − U_lp`. `Qlp` must be at least 
   wallets, because manipulating traction metrics is grounds for disqualification (§13).
 - US IPs are blocked and a Reg S notice is shown, because projects that enable trading for US users are out
   of scope (FAQ).
-- The README and the submission form state what was built during the Quest Period (2026-11-05 to 12-05),
+- The README and the submission form state what was built during the Quest Period (2026-11-05 to 12-12),
   separately from the pre-existing parts in section 8 (§6).
 
 ## 7. B20 on Base Sepolia
