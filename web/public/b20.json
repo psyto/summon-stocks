@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-11-25T23:27:44Z",
- "registered": 425,
+ "generatedAt": "2026-12-02T06:44:44Z",
+ "registered": 435,
  "summary": {
-  "never": 287,
-  "issued": 81,
-  "trading": 57
+  "never": 262,
+  "issued": 120,
+  "trading": 53
  },
- "neverWithPythFeed": 141,
+ "neverWithPythFeed": 122,
  "stocks": [
   {
    "symbol": "RKTc",
    "ticker": "RKT",
    "name": "Rocket Companies, Inc.",
    "address": "0xb200000000000000000000000D3176ee4af1102d",
-   "supply": 140.0,
+   "supply": 1630.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
@@ -24,7 +24,7 @@
    "ticker": "LYFT",
    "name": "Lyft, Inc.",
    "address": "0xB20000000000000000000005717Baa337022c782",
-   "supply": 120.0,
+   "supply": 1470.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
@@ -46,9 +46,9 @@
    "ticker": "AMD",
    "name": "Advanced Micro Devices, Inc.",
    "address": "0xB2000000000000000000000d8Ce462E99ee7A47B",
-   "supply": 1333.61499485,
-   "liquidityUsd": 196336,
-   "volume24hUsd": 4670245,
+   "supply": 1218.34465657,
+   "liquidityUsd": 204552,
+   "volume24hUsd": 5160635,
    "pythFeed": "0x3622e381dbca2efd1859253763b1adc63f7f9abb8e76da1aa8e638a57ccde93e",
    "status": "trading"
   },
@@ -57,10 +57,32 @@
    "ticker": "KSS",
    "name": "Kohl's Corporation",
    "address": "0xB200000000000000000000105A1f43ff3605C5De",
-   "supply": 90.0,
+   "supply": 936.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x199de6a3182e636305a268156c9e0fb58b845a1a9c40a2673f6262d621bd5ada",
+   "status": "issued"
+  },
+  {
+   "symbol": "PLNTc",
+   "ticker": "PLNT",
+   "name": "Planet Fitness, Inc.",
+   "address": "0xb20000000000000000000011b20aebe0Bd567F1c",
+   "supply": 32.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
+   "status": "issued"
+  },
+  {
+   "symbol": "SMPLc",
+   "ticker": "SMPL",
+   "name": "The Simply Good Foods Company",
+   "address": "0xB2000000000000000000001409f816682b7772b7",
+   "supply": 150.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
    "status": "issued"
   },
   {
@@ -68,9 +90,9 @@
    "ticker": "ANT",
    "name": "Anthropic, PBC",
    "address": "0xb20000000000000000000016e38FD364d271Ba28",
-   "supply": 19674.59938358,
-   "liquidityUsd": 735424,
-   "volume24hUsd": 10344306,
+   "supply": 11838.69337834,
+   "liquidityUsd": 337892,
+   "volume24hUsd": 18178368,
    "pythFeed": "0xe9b31c413010c75b80d2307f5164e7ca86b6f1f4d1df092f4f44053d355e226f",
    "status": "trading"
   },
@@ -79,9 +101,9 @@
    "ticker": "BE",
    "name": "Bloom Energy Corporation",
    "address": "0xb20000000000000000000016f9dfe862feBA122b",
-   "supply": 1630.98802313,
-   "liquidityUsd": 116873,
-   "volume24hUsd": 50833,
+   "supply": 1273.33796826,
+   "liquidityUsd": 108438,
+   "volume24hUsd": 145585,
    "pythFeed": "0xa955f59cec6006d55ac21ab009c92662f2d9250bc22b86fcce16e7962c129c4f",
    "status": "trading"
   },
@@ -91,19 +113,19 @@
    "name": "Banco Santander, S.A.",
    "address": "0xB20000000000000000000017BB66E9301E913A99",
    "supply": 2491.0,
-   "liquidityUsd": 29940,
-   "volume24hUsd": 21,
+   "liquidityUsd": 4872,
+   "volume24hUsd": 88,
    "pythFeed": null,
-   "status": "trading"
+   "status": "issued"
   },
   {
    "symbol": "SKHYc",
    "ticker": "SKHY",
    "name": "SK hynix Inc.",
    "address": "0xb200000000000000000000187f7071D6E321a7d2",
-   "supply": 2804.7041319,
-   "liquidityUsd": 71339,
-   "volume24hUsd": 316484,
+   "supply": 2440.7041319,
+   "liquidityUsd": 69040,
+   "volume24hUsd": 227545,
    "pythFeed": "0xe5725db9661fa7df89131c9d7fd85c30122523a1e864d03986911342a43cd47c",
    "status": "trading"
   },
@@ -113,7 +135,7 @@
    "name": "Pfizer Inc",
    "address": "0xB20000000000000000000018FE7eC7d6DfeeB528",
    "supply": 9.86627835,
-   "liquidityUsd": 185,
+   "liquidityUsd": 199,
    "volume24hUsd": 0,
    "pythFeed": "0x0704ad7547b3dfee329266ee53276349d48e4587cb08264a2818288f356efd1d",
    "status": "issued"
@@ -123,20 +145,42 @@
    "ticker": "CRCL",
    "name": "Circle Internet Group Inc.",
    "address": "0xB20000000000000000000019f6E7C675b73C2e4D",
-   "supply": 3341.4313546,
-   "liquidityUsd": 123666,
-   "volume24hUsd": 147748,
+   "supply": 3539.01009001,
+   "liquidityUsd": 137317,
+   "volume24hUsd": 220080,
    "pythFeed": "0x92b8527aabe59ea2b12230f7b532769b133ffb118dfbd48ff676f14b273f1365",
    "status": "trading"
+  },
+  {
+   "symbol": "CORZc",
+   "ticker": "CORZ",
+   "name": "Core Scientific, Inc.",
+   "address": "0xB2000000000000000000001aaa9010Cd65f82c5E",
+   "supply": 170.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x214fc87a8f0f5adc797fc1f7927e1040650366e8f943e20caf13ad0d6e806956",
+   "status": "issued"
+  },
+  {
+   "symbol": "CAVAc",
+   "ticker": "CAVA",
+   "name": "CAVA Group, Inc.",
+   "address": "0xb2000000000000000000001b6e407239EB31EDCf",
+   "supply": 36.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
+   "status": "issued"
   },
   {
    "symbol": "TSLAc",
    "ticker": "TSLA",
    "name": "Tesla Inc.",
    "address": "0xb2000000000000000000001e800a7f5189430cD0",
-   "supply": 6404.4246083,
-   "liquidityUsd": 261013,
-   "volume24hUsd": 7013455,
+   "supply": 6296.82595355,
+   "liquidityUsd": 210739,
+   "volume24hUsd": 5884098,
    "pythFeed": "0x16dad506d7db8da01c87581c87ca897a012a153557d4d578c3b9c9e1bc0632f1",
    "status": "trading"
   },
@@ -145,7 +189,7 @@
    "ticker": "BROS",
    "name": "Dutch Bros Inc.",
    "address": "0xB2000000000000000000001ECFAcCd9047D3B544",
-   "supply": 57.0,
+   "supply": 693.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
@@ -156,8 +200,8 @@
    "ticker": "SOUN",
    "name": "SoundHound AI, Inc.",
    "address": "0xB2000000000000000000002137743D4a01Fe4e88",
-   "supply": 693.93243255,
-   "liquidityUsd": 85,
+   "supply": 9453.93243255,
+   "liquidityUsd": 56,
    "volume24hUsd": 0,
    "pythFeed": "0x88232bfe2ca44449224f24fc862d4b4fed9144e53f6cf9f0a939f88b82b4f8cd",
    "status": "issued"
@@ -168,8 +212,8 @@
    "name": "Berkshire Hathaway Inc. Class B",
    "address": "0xb20000000000000000000024170488e788CBbCb4",
    "supply": 251.16992071,
-   "liquidityUsd": 105154,
-   "volume24hUsd": 4,
+   "liquidityUsd": 108241,
+   "volume24hUsd": 74160,
    "pythFeed": null,
    "status": "trading"
   },
@@ -189,7 +233,7 @@
    "ticker": "OPEN",
    "name": "Opendoor Technologies Inc.",
    "address": "0xb200000000000000000000259694B27Bf052E7d7",
-   "supply": 1600.0,
+   "supply": 19800.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xb4ef19d348a726dad5a655bcac5fe6e09c83af142bf1006b45d0f9ca4d5a46b5",
@@ -211,9 +255,9 @@
    "ticker": "ARM",
    "name": "Arm Holdings plc",
    "address": "0xB20000000000000000000026215D755356E5043f",
-   "supply": 294.49890308,
-   "liquidityUsd": 29048,
-   "volume24hUsd": 23505,
+   "supply": 258.49890308,
+   "liquidityUsd": 30279,
+   "volume24hUsd": 23456,
    "pythFeed": "0x957bf692b35cc62f222dbf4dc6929130df42fe17c9f03373f44c01f78b05391e",
    "status": "trading"
   },
@@ -222,9 +266,9 @@
    "ticker": "GOOGL",
    "name": "Alphabet Inc.",
    "address": "0xb2000000000000000000002D0BA3164cc74f58B7",
-   "supply": 38306.90301794,
-   "liquidityUsd": 1246984,
-   "volume24hUsd": 15222504,
+   "supply": 37002.39497254,
+   "liquidityUsd": 1022871,
+   "volume24hUsd": 13568862,
    "pythFeed": "0x5a48c03e9b9cb337801073ed9d166817473697efff0d138874e0f6a33d6d5aa6",
    "status": "trading"
   },
@@ -234,8 +278,8 @@
    "name": "NIO Inc.",
    "address": "0xb2000000000000000000002D2B5dc53c61f1bA06",
    "supply": 15319.0,
-   "liquidityUsd": 37159,
-   "volume24hUsd": 16,
+   "liquidityUsd": 30991,
+   "volume24hUsd": 396,
    "pythFeed": "0xc8916a12ca17ed0883e37a10c8962370fbd2878a35bb70f6902a0f52be73338c",
    "status": "trading"
   },
@@ -244,7 +288,7 @@
    "ticker": "ISRG",
    "name": "Intuitive Surgical, Inc.",
    "address": "0xB2000000000000000000002F7Bd112b645574214",
-   "supply": 4.8,
+   "supply": 58.5,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xad4dc1db82c47e0822afef9d9eca7bf693cdad20dd61fcd5aa1b6895b1b90190",
@@ -256,8 +300,8 @@
    "name": "Sea Limited",
    "address": "0xB2000000000000000000003088798F6d0722AaAC",
    "supply": 447.0,
-   "liquidityUsd": 25869,
-   "volume24hUsd": 199,
+   "liquidityUsd": 26167,
+   "volume24hUsd": 5,
    "pythFeed": null,
    "status": "trading"
   },
@@ -267,8 +311,8 @@
    "name": "Adobe Inc.",
    "address": "0xB20000000000000000000034533Ed3961f222Cd4",
    "supply": 600.0,
-   "liquidityUsd": 105288,
-   "volume24hUsd": 13,
+   "liquidityUsd": 105282,
+   "volume24hUsd": 6,
    "pythFeed": "0xdf82dc88ea742bb42bdb845e5fc3ca4eef2354c67357d338221e8a696891b4ca",
    "status": "trading"
   },
@@ -277,9 +321,9 @@
    "ticker": "ORCL",
    "name": "Oracle Corporation",
    "address": "0xb200000000000000000000347AFbA223D7B6b63C",
-   "supply": 3186.17384102,
-   "liquidityUsd": 150909,
-   "volume24hUsd": 3195442,
+   "supply": 3522.0663379,
+   "liquidityUsd": 177469,
+   "volume24hUsd": 3379990,
    "pythFeed": "0xe47ff732eaeb6b4163902bdee61572659ddf326511917b1423bae93fcdf3153c",
    "status": "trading"
   },
@@ -300,10 +344,10 @@
    "name": "Unilever Plc",
    "address": "0xB200000000000000000000349ef3Aa93a0897476",
    "supply": 564.0,
-   "liquidityUsd": 26025,
-   "volume24hUsd": 8,
+   "liquidityUsd": 82,
+   "volume24hUsd": 0,
    "pythFeed": null,
-   "status": "trading"
+   "status": "issued"
   },
   {
    "symbol": "MPc",
@@ -321,9 +365,9 @@
    "ticker": "SNDK",
    "name": "Sandisk Corporation",
    "address": "0xb200000000000000000000397293Cb8cda9a10c5",
-   "supply": 3636.28853669,
-   "liquidityUsd": 915340,
-   "volume24hUsd": 26239721,
+   "supply": 2888.66353669,
+   "liquidityUsd": 749562,
+   "volume24hUsd": 23474502,
    "pythFeed": "0xc86a1f20cd7d5d07932baea30bcd8e479b775c4f51f82526bf1de6dc79fa3f76",
    "status": "trading"
   },
@@ -332,7 +376,7 @@
    "ticker": "NEM",
    "name": "Newmont Corporation",
    "address": "0xb2000000000000000000003AA0410688bAf4Da88",
-   "supply": 21.11104377,
+   "supply": 245.99994377,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x29caf4d900d3080e56306ac41a9856735b89cb4df6813dd7b83e9eb96c04700d",
@@ -343,7 +387,7 @@
    "ticker": "CMCSA",
    "name": "Comcast Corporation",
    "address": "0xb2000000000000000000003bd46dbdE905508B16",
-   "supply": 79.0,
+   "supply": 972.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x1bd6720eea4df323c076c9bbc1e98e8f5fe4bd16584e56468c5fb6b1a6072725",
@@ -361,6 +405,17 @@
    "status": "issued"
   },
   {
+   "symbol": "BOOTc",
+   "ticker": "BOOT",
+   "name": "Boot Barn Holdings, Inc.",
+   "address": "0xB2000000000000000000003E5e2892158e25DD7b",
+   "supply": 13.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
+   "status": "issued"
+  },
+  {
    "symbol": "SOFIc",
    "ticker": "SOFI",
    "name": "SoFi Technologies, Inc.",
@@ -372,12 +427,34 @@
    "status": "issued"
   },
   {
+   "symbol": "SWBIc",
+   "ticker": "SWBI",
+   "name": "Smith & Wesson Brands, Inc.",
+   "address": "0xb2000000000000000000003FE90a64263B7F9E74",
+   "supply": 120.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
+   "status": "issued"
+  },
+  {
+   "symbol": "CELHc",
+   "ticker": "CELH",
+   "name": "Celsius Holdings, Inc.",
+   "address": "0xB2000000000000000000004161B4168d03841511",
+   "supply": 66.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x56954c7f2b1af2edc80212cb56924cfb0f5e076bba6bd0aeb8a78a67cb2b82ef",
+   "status": "issued"
+  },
+  {
    "symbol": "DJTc",
    "ticker": "DJT",
    "name": "Trump Media & Technology Group Corp.",
    "address": "0xb200000000000000000000428E3a3eebBb20692B",
    "supply": 12337.7700557,
-   "liquidityUsd": 101,
+   "liquidityUsd": 81,
    "volume24hUsd": 0,
    "pythFeed": "0xcabf6dfb723b12ac8a67e919379d177903580f8d3ae2fad3897198dc07a5a861",
    "status": "issued"
@@ -387,7 +464,7 @@
    "ticker": "CROX",
    "name": "Crocs, Inc.",
    "address": "0xb200000000000000000000431a5C1E48E3b1d130",
-   "supply": 13.0,
+   "supply": 156.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
@@ -398,7 +475,7 @@
    "ticker": "WULF",
    "name": "TeraWulf Inc.",
    "address": "0xb200000000000000000000432a1d2Bd864ACEc82",
-   "supply": 190.0,
+   "supply": 2490.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x7717b73c7f19ffb1e6e5da542836fa3464559ec971df475455471433a005e2a6",
@@ -409,9 +486,9 @@
    "ticker": "HIMS",
    "name": "Hims & Hers Health, Inc.",
    "address": "0xB20000000000000000000043a599976181Bcf336",
-   "supply": 20170.29559356,
-   "liquidityUsd": 134158,
-   "volume24hUsd": 1975146,
+   "supply": 21941.07354045,
+   "liquidityUsd": 157549,
+   "volume24hUsd": 1669289,
    "pythFeed": "0x2132cbc333161e94b91da745ed73b1450410fdc870f2235bf628c28da358b652",
    "status": "trading"
   },
@@ -420,8 +497,8 @@
    "ticker": "WEN",
    "name": "Wendy's Co",
    "address": "0xB20000000000000000000044E3CD7a0E1028E57a",
-   "supply": 465.99488697,
-   "liquidityUsd": 83,
+   "supply": 3052.53238697,
+   "liquidityUsd": 78,
    "volume24hUsd": 0,
    "pythFeed": "0xc6101ee4f14af5581a3995438bf0e80a574dd28fd497685988b526ae9ba34749",
    "status": "issued"
@@ -432,8 +509,8 @@
    "name": "PayPal Holdings, Inc.",
    "address": "0xb200000000000000000000450ad3abE5d4846c6E",
    "supply": 615.06274496,
-   "liquidityUsd": 609,
-   "volume24hUsd": 1,
+   "liquidityUsd": 303,
+   "volume24hUsd": 0,
    "pythFeed": "0x773c3b11f6be58e8151966a9f5832696d8cd08884ccc43ac8965a7ebea911533",
    "status": "issued"
   },
@@ -442,9 +519,9 @@
    "ticker": "MSTR",
    "name": "Strategy Inc.",
    "address": "0xb2000000000000000000004884b426556b92883d",
-   "supply": 22147.97804302,
-   "liquidityUsd": 699872,
-   "volume24hUsd": 19221000,
+   "supply": 24150.97804302,
+   "liquidityUsd": 769978,
+   "volume24hUsd": 15829274,
    "pythFeed": "0xe1e80251e5f5184f2195008382538e847fafc36f751896889dd3d1b1f6111f09",
    "status": "trading"
   },
@@ -453,7 +530,7 @@
    "ticker": "TKR",
    "name": "The Timken Company",
    "address": "0xB20000000000000000000049B9fC3b3c8C9402ff",
-   "supply": 18.0,
+   "supply": 245.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
@@ -465,7 +542,7 @@
    "name": "Snowflake Inc.",
    "address": "0xB2000000000000000000004AcDC9A922FCfBCc7f",
    "supply": 500.0,
-   "liquidityUsd": 105451,
+   "liquidityUsd": 104747,
    "volume24hUsd": 20,
    "pythFeed": "0x14291d2651ecf1f9105729bdc59553c1ce73fb3d6c931dd98a9d2adddc37e00f",
    "status": "trading"
@@ -475,21 +552,43 @@
    "ticker": "INTC",
    "name": "Intel Corporation",
    "address": "0xB2000000000000000000004AFF16039bA04bdFBc",
-   "supply": 2851.12756753,
-   "liquidityUsd": 116744,
-   "volume24hUsd": 142705,
+   "supply": 2922.42611892,
+   "liquidityUsd": 116259,
+   "volume24hUsd": 600862,
    "pythFeed": "0xc1751e085ee292b8b3b9dd122a135614485a201c35dfc653553f0e28c1baf3ff",
    "status": "trading"
+  },
+  {
+   "symbol": "AXONc",
+   "ticker": "AXON",
+   "name": "Axon Enterprise, Inc.",
+   "address": "0xb2000000000000000000004cc3E96cEb78541d33",
+   "supply": 5.4,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x9e2f2b1adb8ac673c4a8dd6f4e4bc7d289df5f1527efd593c69ffd866faaba44",
+   "status": "issued"
   },
   {
    "symbol": "AALc",
    "ticker": "AAL",
    "name": "American Airlines Group Inc.",
    "address": "0xB2000000000000000000004FeB8D277Dd14b08Bb",
-   "supply": 160.0,
+   "supply": 1990.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xd5399c95ddc3219ab8b03bd51ca81560bc92a648950bf964eef67bfd9783654a",
+   "status": "issued"
+  },
+  {
+   "symbol": "RXRXc",
+   "ticker": "RXRX",
+   "name": "Recursion Pharmaceuticals, Inc.",
+   "address": "0xb200000000000000000000501Ef81F911eB57656",
+   "supply": 720.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x303e2b3c5ca84d33cad4b179ff2ee5a53cc2070b72655b0db4170ec19d799f82",
    "status": "issued"
   },
   {
@@ -508,10 +607,32 @@
    "ticker": "ULTA",
    "name": "Ulta Beauty, Inc.",
    "address": "0xb20000000000000000000053d000bAC95662D1e4",
-   "supply": 3.2,
+   "supply": 38.9,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x6187f28a5c56dfd380dfa2b718b4062f8c3ae8a0e32f7c11078e76b31269f49c",
+   "status": "issued"
+  },
+  {
+   "symbol": "SBETc",
+   "ticker": "SBET",
+   "name": "Sharplink, Inc.",
+   "address": "0xb200000000000000000000559eC0BEdaacf436eA",
+   "supply": 420.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x6b5bedda9e9d6354c5b93659cba6747d21b527437022da6e5f32e3b53e485a04",
+   "status": "issued"
+  },
+  {
+   "symbol": "CLOVc",
+   "ticker": "CLOV",
+   "name": "Clover Health Investments, Corp.",
+   "address": "0xb20000000000000000000055e63C4c1cDC6b7A36",
+   "supply": 480.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x604e6beab5541336b1668470fd5745fb40a797e45f3c543a45c731247c5d8ccf",
    "status": "issued"
   },
   {
@@ -530,9 +651,9 @@
    "ticker": "NFLX",
    "name": "Netflix Inc",
    "address": "0xb20000000000000000000058B8c947e44011dFE6",
-   "supply": 7423.18582151,
-   "liquidityUsd": 178029,
-   "volume24hUsd": 2169888,
+   "supply": 7889.21702433,
+   "liquidityUsd": 150765,
+   "volume24hUsd": 1934355,
    "pythFeed": "0x8376cfd7ca8bcdf372ced05307b24dced1f15b1afafdeff715664598f15a3dd2",
    "status": "trading"
   },
@@ -541,10 +662,21 @@
    "ticker": "IONQ",
    "name": "IonQ, Inc.",
    "address": "0xb20000000000000000000058F143099d5F79b0ec",
-   "supply": 88.0,
+   "supply": 1060.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x6af68a227de372e5d19183679911e468e06d85c013f56c376a78a4d942f8f269",
+   "status": "issued"
+  },
+  {
+   "symbol": "FIGRc",
+   "ticker": "FIGR",
+   "name": "Figure Technology Solutions, Inc.",
+   "address": "0xb2000000000000000000005A41bef59807119850",
+   "supply": 74.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0xed3eb3353fd34a90ee3613defda80c11ae2b58c04ddcfd4ff351c3c66e9629b3",
    "status": "issued"
   },
   {
@@ -553,8 +685,8 @@
    "name": "Nokia Corporation",
    "address": "0xB2000000000000000000005ac674f707E357409c",
    "supply": 5644.30348936,
-   "liquidityUsd": 28262,
-   "volume24hUsd": 3595,
+   "liquidityUsd": 28561,
+   "volume24hUsd": 1585,
    "pythFeed": "0xff1717bc1de364c8473f9c1928dad930a9ecc952d91f26133a7f94eb03166316",
    "status": "trading"
   },
@@ -563,7 +695,7 @@
    "ticker": "NDSN",
    "name": "Nordson Corporation",
    "address": "0xb2000000000000000000005B1E5aD3c6aeaBedDd",
-   "supply": 6.2,
+   "supply": 77.9,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x6727509d8f206c8615b61a01039caa23b45271196e603daebb0366d5e864666f",
@@ -575,8 +707,8 @@
    "name": "Roblox Corporation",
    "address": "0xB2000000000000000000005bd7AE89b9E6189Bb5",
    "supply": 73.40046308,
-   "liquidityUsd": 384,
-   "volume24hUsd": 786,
+   "liquidityUsd": 388,
+   "volume24hUsd": 64,
    "pythFeed": "0xd62134a195739141d0649991f11fe0f9cd9eb83fd890bc3ba41dfdd18c1a49f4",
    "status": "issued"
   },
@@ -585,7 +717,7 @@
    "ticker": "YUM",
    "name": "YUM! Brands, Inc.",
    "address": "0xB2000000000000000000005C8324136dE0f4134a",
-   "supply": 12.0,
+   "supply": 150.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x39763876ae1b3c2402f6d1e2f40d33fb4493ddd97d9edc42e64bd61f718b0eb7",
@@ -596,7 +728,18 @@
    "ticker": "AEO",
    "name": "American Eagle Outfitters, Inc.",
    "address": "0xB2000000000000000000006064f8EC027f042294",
-   "supply": 82.0,
+   "supply": 1130.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
+   "status": "issued"
+  },
+  {
+   "symbol": "YETIc",
+   "ticker": "YETI",
+   "name": "YETI Holdings, Inc.",
+   "address": "0xb200000000000000000000613C15F118DF2b189B",
+   "supply": 46.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
@@ -608,8 +751,8 @@
    "name": "Vale S.A.",
    "address": "0xB20000000000000000000063376b142C0764B489",
    "supply": 3503.0,
-   "liquidityUsd": 20500,
-   "volume24hUsd": 22,
+   "liquidityUsd": 21501,
+   "volume24hUsd": 0,
    "pythFeed": "0x89dd5fb5c30324f3cb11920e3e5ca7de7732abf3889f93bf3757f9509715a89f",
    "status": "trading"
   },
@@ -625,14 +768,47 @@
    "status": "issued"
   },
   {
+   "symbol": "PURRc",
+   "ticker": "PURR",
+   "name": "Hyperliquid Strategies Inc",
+   "address": "0xB20000000000000000000065ca0F772a5502E976",
+   "supply": 250.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0xb95c77565b8fcf080abfaee5fbd966e6732d9bb05ed7e839222c6352066929d8",
+   "status": "issued"
+  },
+  {
    "symbol": "RDDTc",
    "ticker": "RDDT",
    "name": "Reddit, Inc.",
    "address": "0xb20000000000000000000066242d4067724cB7A1",
    "supply": 651.79872126,
-   "liquidityUsd": 309,
+   "liquidityUsd": 313,
    "volume24hUsd": 0,
    "pythFeed": "0xc0ece6b9254797f4384bda1ba3f2c33259f552c7849a86b3029e811be5ea9227",
+   "status": "issued"
+  },
+  {
+   "symbol": "LUNRc",
+   "ticker": "LUNR",
+   "name": "Intuitive Machines, Inc.",
+   "address": "0xB200000000000000000000674E1325DBdF06B309",
+   "supply": 200.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0xd5385d0f9a7b6268a357094c841bec5834b02265cb3ac439e53963a55defb38f",
+   "status": "issued"
+  },
+  {
+   "symbol": "PZZAc",
+   "ticker": "PZZA",
+   "name": "Papa John\u2019s International, Inc.",
+   "address": "0xb20000000000000000000068987dacde1dB79Cd4",
+   "supply": 95.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
    "status": "issued"
   },
   {
@@ -640,7 +816,7 @@
    "ticker": "CIFR",
    "name": "Cipher Digital Inc.",
    "address": "0xB200000000000000000000690275843B6e246286",
-   "supply": 330.0,
+   "supply": 4540.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x55a91bd14858a0039cb21d56ac87bd796fb257a78786d3a81d64e8dff2373af3",
@@ -651,10 +827,21 @@
    "ticker": "ELF",
    "name": "e.l.f. Beauty, Inc.",
    "address": "0xb2000000000000000000006b7f6966EE0453E251",
-   "supply": 19.0,
+   "supply": 230.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x17df3a972c67b87aef55e8a5bfa8196a0c182ff30ce1ef3b682e94a75949a7fa",
+   "status": "issued"
+  },
+  {
+   "symbol": "GLXYc",
+   "ticker": "GLXY",
+   "name": "Galaxy Digital Inc.",
+   "address": "0xB2000000000000000000006de7888c3FffD803ac",
+   "supply": 170.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x67e031d1723e5c89e4a826d80b2f3b41a91b05ef6122d523b8829a02e0f563aa",
    "status": "issued"
   },
   {
@@ -662,7 +849,7 @@
    "ticker": "HUT",
    "name": "Hut 8 Corp.",
    "address": "0xb2000000000000000000006Ee1C139a723872e09",
-   "supply": 40.0,
+   "supply": 512.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xfb88ad7526f97f7ca6f43aaa7d3b620f412968db2cbcfac1e906362def8456f3",
@@ -673,9 +860,9 @@
    "ticker": "HOOD",
    "name": "Robinhood Markets, Inc.",
    "address": "0xb2000000000000000000006F944897540579D3f2",
-   "supply": 4932.61260998,
-   "liquidityUsd": 112942,
-   "volume24hUsd": 1772843,
+   "supply": 6410.17811296,
+   "liquidityUsd": 138991,
+   "volume24hUsd": 2364672,
    "pythFeed": "0x306736a4035846ba15a3496eed57225b64cc19230a50d14f3ed20fd7219b7849",
    "status": "trading"
   },
@@ -685,7 +872,7 @@
    "name": "Cerebras Systems Inc.",
    "address": "0xb200000000000000000000720133EeDF525f93E2",
    "supply": 2.9058763,
-   "liquidityUsd": 36,
+   "liquidityUsd": 35,
    "volume24hUsd": 0,
    "pythFeed": "0x7b6809a00a53228f74622e4909750c0d86a2081032955e02c8e3503b1b93829a",
    "status": "issued"
@@ -695,7 +882,7 @@
    "ticker": "BALL",
    "name": "Ball Corporation",
    "address": "0xb200000000000000000000747BFfA52Fe2C2510B",
-   "supply": 28.0,
+   "supply": 372.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x906e8ef631023ae858c46e558604401c827c69f503795b4603d29f69e57afbef",
@@ -707,8 +894,8 @@
    "name": "GameStop Corp.",
    "address": "0xb2000000000000000000007790ed6E48e06eD935",
    "supply": 6490.00732968,
-   "liquidityUsd": 104611,
-   "volume24hUsd": 868,
+   "liquidityUsd": 104507,
+   "volume24hUsd": 6,
    "pythFeed": "0x6f9cd89ef1b7fd39f667101a91ad578b6c6ace4579d5f7f285a4b06aa4504be6",
    "status": "trading"
   },
@@ -717,10 +904,21 @@
    "ticker": "BIIB",
    "name": "Biogen Inc.",
    "address": "0xB20000000000000000000077bbd6469ecFE8c0b4",
-   "supply": 7.7,
+   "supply": 95.6,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x1fba752348cffe265d87fd24eb641664234a089ff11947ac8d1bcfaa9430c453",
+   "status": "issued"
+  },
+  {
+   "symbol": "IBRXc",
+   "ticker": "IBRX",
+   "name": "ImmunityBio, Inc.",
+   "address": "0xB20000000000000000000077D13D6c79B6C11c5A",
+   "supply": 340.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
    "status": "issued"
   },
   {
@@ -728,9 +926,9 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corporation",
    "address": "0xb20000000000000000000078ee7ce2fE4908108C",
-   "supply": 70887.96720439,
-   "liquidityUsd": 1730966,
-   "volume24hUsd": 36135361,
+   "supply": 71388.69784211,
+   "liquidityUsd": 1868703,
+   "volume24hUsd": 42910215,
    "pythFeed": "0xb1073854ed24cbc755dc527418f52b7d271f6cc967bbf8d8129112b18860a593",
    "status": "trading"
   },
@@ -746,13 +944,24 @@
    "status": "issued"
   },
   {
+   "symbol": "ENPHc",
+   "ticker": "ENPH",
+   "name": "Enphase Energy, Inc.",
+   "address": "0xB2000000000000000000007a90b2D9Ed101035A8",
+   "supply": 90.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x5ec583659f690a921cd7a5be9dd2730d67b2541528ca5b1ff99df3e5d44bbedb",
+   "status": "issued"
+  },
+  {
    "symbol": "SPCXc",
    "ticker": "SPCX",
    "name": "Space Exploration Technologies Corp.",
    "address": "0xb2000000000000000000007b9fcbd005511aCBd5",
-   "supply": 31768.36553606,
-   "liquidityUsd": 934558,
-   "volume24hUsd": 10287388,
+   "supply": 30787.39332067,
+   "liquidityUsd": 876913,
+   "volume24hUsd": 10424063,
    "pythFeed": "0x8a593d6edde7a3095213c88116d8840d01e93c2ddeb800bc891772eb8b93bb94",
    "status": "trading"
   },
@@ -761,11 +970,22 @@
    "ticker": "PLTR",
    "name": "Palantir Technologies Inc.",
    "address": "0xb2000000000000000000007d16372840dF4dAbbe",
-   "supply": 3003.1644923,
-   "liquidityUsd": 219758,
-   "volume24hUsd": 1270463,
+   "supply": 3152.78742596,
+   "liquidityUsd": 234206,
+   "volume24hUsd": 1337613,
    "pythFeed": "0x11a70634863ddffb71f2b11f2cff29f73f3db8f6d0b78c49f2b5f4ad36e885f0",
    "status": "trading"
+  },
+  {
+   "symbol": "EATc",
+   "ticker": "EAT",
+   "name": "Brinker International, Inc.",
+   "address": "0xB200000000000000000000808E9CCA9ED8e4Da61",
+   "supply": 8.7,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
+   "status": "issued"
   },
   {
    "symbol": "NOWc",
@@ -773,8 +993,8 @@
    "name": "ServiceNow, Inc.",
    "address": "0xB20000000000000000000082Cd2C7801305808Df",
    "supply": 1400.0,
-   "liquidityUsd": 104988,
-   "volume24hUsd": 37,
+   "liquidityUsd": 105356,
+   "volume24hUsd": 558,
    "pythFeed": "0x69d2eebcc3c62889f1c0105ff347f296eb435cba8d2e4705a486fd47a8fe1a1b",
    "status": "trading"
   },
@@ -783,10 +1003,21 @@
    "ticker": "ON",
    "name": "ON Semiconductor Corporation",
    "address": "0xB20000000000000000000085367ee92c15B5F613",
-   "supply": 30.0,
+   "supply": 400.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x35f08f92f05ab4fd2117f8d857238f5eb25213fefe95e7ba042babea512a0a5b",
+   "status": "issued"
+  },
+  {
+   "symbol": "UAAc",
+   "ticker": "UAA",
+   "name": "Under Armour, Inc.",
+   "address": "0xb200000000000000000000879A74C76C73a27d71",
+   "supply": 400.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
    "status": "issued"
   },
   {
@@ -794,7 +1025,7 @@
    "ticker": "WW",
    "name": "WW International, Inc.",
    "address": "0xb20000000000000000000089221e238277d52515",
-   "supply": 250.0,
+   "supply": 3190.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
@@ -805,10 +1036,32 @@
    "ticker": "AFRM",
    "name": "Affirm Holdings, Inc.",
    "address": "0xb200000000000000000000896d4cF2f1866d9bCe",
-   "supply": 34.0,
+   "supply": 413.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x137b11f6e570f46d5cbcf1ebe05ba1bbc677d419ba6eefb5e7f0786c11adae06",
+   "status": "issued"
+  },
+  {
+   "symbol": "Wc",
+   "ticker": "W",
+   "name": "Wayfair Inc.",
+   "address": "0xb20000000000000000000089BC72C3E637a02AdB",
+   "supply": 18.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
+   "status": "issued"
+  },
+  {
+   "symbol": "TTDc",
+   "ticker": "TTD",
+   "name": "The Trade Desk, Inc.",
+   "address": "0xB2000000000000000000008baF7bb82e4C37743f",
+   "supply": 140.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x0ad2003fcf837c63f83ce1238efaadce0976ef93d4b3b0befbbf5e196945c385",
    "status": "issued"
   },
   {
@@ -816,9 +1069,9 @@
    "ticker": "META",
    "name": "Meta Platforms Inc.",
    "address": "0xb2000000000000000000008bC8786B856E61707C",
-   "supply": 9248.44125516,
-   "liquidityUsd": 688219,
-   "volume24hUsd": 10415871,
+   "supply": 9201.45599864,
+   "liquidityUsd": 883422,
+   "volume24hUsd": 10459929,
    "pythFeed": "0x78a3e3b8e676a8f73c439f5d749737034b139bbbe899ba5775216fba596607fe",
    "status": "trading"
   },
@@ -828,10 +1081,21 @@
    "name": "Novo Nordisk A/S",
    "address": "0xb2000000000000000000008D5328e9208773dC58",
    "supply": 818.0,
-   "liquidityUsd": 25482,
-   "volume24hUsd": 92,
+   "liquidityUsd": 62,
+   "volume24hUsd": 6,
    "pythFeed": "0x8dde322496e031d942b9eee8ca769d618cd2e69b18196644369379f5a1e7c23d",
-   "status": "trading"
+   "status": "issued"
+  },
+  {
+   "symbol": "WOLFc",
+   "ticker": "WOLF",
+   "name": "Wolfspeed, Inc.",
+   "address": "0xB2000000000000000000008Df9Bc22Db1d7dA2a5",
+   "supply": 100.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0xf23c1137cf7d21fb6b6387e155536f25feea7a81ae4345407c2629ee397aa490",
+   "status": "issued"
   },
   {
    "symbol": "PMc",
@@ -849,9 +1113,9 @@
    "ticker": "WDC",
    "name": "Western Digital Corporation",
    "address": "0xb2000000000000000000008fde21a1F5c69FeC0b",
-   "supply": 500.02604587,
-   "liquidityUsd": 105124,
-   "volume24hUsd": 1026,
+   "supply": 505.07737684,
+   "liquidityUsd": 104791,
+   "volume24hUsd": 1927,
    "pythFeed": "0x37a782cf9bb6061d4cca34a419fb1ae5a8edf71ae8843206ea88b4ba696d4706",
    "status": "trading"
   },
@@ -860,7 +1124,7 @@
    "ticker": "U",
    "name": "Unity Software Inc.",
    "address": "0xB200000000000000000000902F48CBa1f39149F7",
-   "supply": 42.0,
+   "supply": 518.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
@@ -878,14 +1142,47 @@
    "status": "issued"
   },
   {
+   "symbol": "OKLOc",
+   "ticker": "OKLO",
+   "name": "Oklo Inc.",
+   "address": "0xB2000000000000000000009188EDFd2FCc8cc81e",
+   "supply": 93.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x0d283a095e94dff4d4e607614ed686eb53e548238fb3af231148c276ecefe83e",
+   "status": "issued"
+  },
+  {
    "symbol": "PTONc",
    "ticker": "PTON",
    "name": "Peloton Interactive, Inc.",
    "address": "0xB2000000000000000000009272A491812842Aa84",
-   "supply": 357.83166189,
-   "liquidityUsd": 56,
+   "supply": 4417.83166189,
+   "liquidityUsd": 64,
    "volume24hUsd": 0,
    "pythFeed": null,
+   "status": "issued"
+  },
+  {
+   "symbol": "SMRc",
+   "ticker": "SMR",
+   "name": "NuScale Power Corporation",
+   "address": "0xb200000000000000000000978546Fe604b8dcbC6",
+   "supply": 570.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x69155365daba71df19c2c0416467b64581052cfa75f44b77f352a92698b81639",
+   "status": "issued"
+  },
+  {
+   "symbol": "VKTXc",
+   "ticker": "VKTX",
+   "name": "Viking Therapeutics, Inc.",
+   "address": "0xb200000000000000000000979eF4Dd6A001b58b1",
+   "supply": 63.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x0feebc96a29156fc192d1a67e28a1cc622e2b614d5c2eb9c822a6466345627b3",
    "status": "issued"
   },
   {
@@ -893,7 +1190,7 @@
    "ticker": "INTU",
    "name": "Intuit Inc.",
    "address": "0xb200000000000000000000989432cD85947EE845",
-   "supply": 7.2,
+   "supply": 92.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x43ef64ff6af44e0648f0328ee56e88fee57943b0aa077c24ef175bb9ecd37133",
@@ -915,7 +1212,7 @@
    "ticker": "HPQ",
    "name": "HP Inc.",
    "address": "0xB2000000000000000000009a3602cF5d020afA98",
-   "supply": 69.0,
+   "supply": 803.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xd1d6eb75702d0e80582c2d5a2df1849b9c83d7afbe99a2d474317f1f356e5659",
@@ -926,7 +1223,7 @@
    "ticker": "PR",
    "name": "Permian Resources Corporation",
    "address": "0xB200000000000000000000a0390525880C1ac72B",
-   "supply": 88.0,
+   "supply": 1170.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xee8d8be099589b377d1761699c311172d895be6d08e940226da5a4d0262d2fc7",
@@ -937,9 +1234,9 @@
    "ticker": "SONY",
    "name": "Sony Group Corporation",
    "address": "0xb200000000000000000000a26326a922FFA87f6C",
-   "supply": 1836.0,
-   "liquidityUsd": 31439,
-   "volume24hUsd": 1773,
+   "supply": 2010.0,
+   "liquidityUsd": 31161,
+   "volume24hUsd": 2021,
    "pythFeed": "0xb4e9d5fc0e0dbf10b138cbbdcb0c211dd6a56676bcf16d09760be7967bd204f9",
    "status": "trading"
   },
@@ -948,7 +1245,7 @@
    "ticker": "MARA",
    "name": "MARA Holdings, Inc.",
    "address": "0xB200000000000000000000a310e034E09186Fb2d",
-   "supply": 400.46948356,
+   "supply": 4609.99998356,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x0fc2ad77a9ab75bcbc3ebd7a9ff60facd08c517309e2d684baa979c910a0e43e",
@@ -959,7 +1256,7 @@
    "ticker": "CHWY",
    "name": "Chewy, Inc.",
    "address": "0xb200000000000000000000A5E12a1842DfcDb118",
-   "supply": 92.0,
+   "supply": 1220.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
@@ -970,8 +1267,19 @@
    "ticker": "DUOL",
    "name": "Duolingo, Inc.",
    "address": "0xb200000000000000000000A613D12dEAfBBb1Db7",
-   "supply": 22.428144,
-   "liquidityUsd": 108,
+   "supply": 170.843144,
+   "liquidityUsd": 109,
+   "volume24hUsd": 1,
+   "pythFeed": null,
+   "status": "issued"
+  },
+  {
+   "symbol": "KODKc",
+   "ticker": "KODK",
+   "name": "Eastman Kodak Company",
+   "address": "0xb200000000000000000000a63E35E673e3776B88",
+   "supply": 220.0,
+   "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
    "status": "issued"
@@ -981,9 +1289,9 @@
    "ticker": "MSFT",
    "name": "Microsoft Corporation",
    "address": "0xB200000000000000000000Ab99cFa739E253872B",
-   "supply": 2589.72338925,
-   "liquidityUsd": 274191,
-   "volume24hUsd": 5877481,
+   "supply": 2637.03531999,
+   "liquidityUsd": 338089,
+   "volume24hUsd": 5584135,
    "pythFeed": "0xd0ca23c1cc005e004ccf1db5bf76aeb6a49218f43dac3d4b275e92de12ded4d1",
    "status": "trading"
   },
@@ -992,7 +1300,7 @@
    "ticker": "GILD",
    "name": "Gilead Sciences, Inc.",
    "address": "0xb200000000000000000000AcccFe56da68b19a0D",
-   "supply": 12.0,
+   "supply": 141.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x29148f7de5819fe7467e99f5f0b22e8fb124d958d8f668c3c17e607d7ed1eb09",
@@ -1003,7 +1311,7 @@
    "ticker": "FSLR",
    "name": "First Solar, Inc.",
    "address": "0xb200000000000000000000b096f2f6021Ac39617",
-   "supply": 14.0,
+   "supply": 169.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x787a166618ea8831a100371b51be91328b0171d0ac57265007b30f10e03de4e6",
@@ -1014,10 +1322,21 @@
    "ticker": "ASTS",
    "name": "AST SpaceMobile, Inc.",
    "address": "0xB200000000000000000000B1a29cF17A1819288a",
-   "supply": 121.16528914,
-   "liquidityUsd": 91,
-   "volume24hUsd": 0,
+   "supply": 1003.16528914,
+   "liquidityUsd": 71,
+   "volume24hUsd": 7,
    "pythFeed": "0x17f979e1f6b7c429e4b9ecee96633dbecdc5378566ddfd3d220b0ef8d874e4bd",
+   "status": "issued"
+  },
+  {
+   "symbol": "RUNc",
+   "ticker": "RUN",
+   "name": "Sunrun Inc.",
+   "address": "0xb200000000000000000000b1b9200405Fb52A8cF",
+   "supply": 280.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
    "status": "issued"
   },
   {
@@ -1032,11 +1351,22 @@
    "status": "issued"
   },
   {
+   "symbol": "SGc",
+   "ticker": "SG",
+   "name": "Sweetgreen, Inc.",
+   "address": "0xB200000000000000000000b57f99Acec3A7490D0",
+   "supply": 170.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
+   "status": "issued"
+  },
+  {
    "symbol": "VRTXc",
    "ticker": "VRTX",
    "name": "Vertex Pharmaceuticals Incorporated",
    "address": "0xb200000000000000000000B92922f6d0c592a456",
-   "supply": 3.7,
+   "supply": 44.3,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xac9de86ae3dcff03514bde733f5793f1446b2cd31f1539a1c449acc3e76cacc1",
@@ -1047,7 +1377,7 @@
    "ticker": "GAP",
    "name": "The Gap, Inc.",
    "address": "0xb200000000000000000000bBA79A25EdfD4B66c0",
-   "supply": 91.0,
+   "supply": 1080.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
@@ -1058,7 +1388,7 @@
    "ticker": "RIOT",
    "name": "Riot Platforms, Inc.",
    "address": "0xb200000000000000000000bd0C7627b663c581A6",
-   "supply": 120.0,
+   "supply": 1500.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x46417522a59b245c5af35c33c13426d991b36514c4c85aaefe1cf787e7daad90",
@@ -1069,10 +1399,21 @@
    "ticker": "DASH",
    "name": "DoorDash, Inc.",
    "address": "0xb200000000000000000000bf391678bf2e38CedB",
-   "supply": 12.0,
+   "supply": 150.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xaf9f76555c0147ec660100ff1639eb128e48c4f16b0aec229b736c04e082de23",
+   "status": "issued"
+  },
+  {
+   "symbol": "RGTIc",
+   "ticker": "RGTI",
+   "name": "Rigetti Computing, Inc.",
+   "address": "0xb200000000000000000000C22fFF2785Bb27b39A",
+   "supply": 230.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x20aead6dcd4da8321806ce377107952863632fb25f43ec03c36ffd575ac7e708",
    "status": "issued"
   },
   {
@@ -1080,9 +1421,9 @@
    "ticker": "AAPL",
    "name": "Apple Inc.",
    "address": "0xb200000000000000000000C2e324d24d7eEcd1fb",
-   "supply": 5842.25161951,
-   "liquidityUsd": 282312,
-   "volume24hUsd": 7646439,
+   "supply": 6247.04906314,
+   "liquidityUsd": 416622,
+   "volume24hUsd": 9481071,
    "pythFeed": "0x49f6b65cb1de6b10eaf75e7c03ca029c306d0357e91b5311b175084a5ad55688",
    "status": "trading"
   },
@@ -1091,7 +1432,7 @@
    "ticker": "ADI",
    "name": "Analog Devices, Inc.",
    "address": "0xB200000000000000000000c33e458d1f892A7917",
-   "supply": 5.5232081,
+   "supply": 75.0999081,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xa388977cbd7b063e456a31267919d86395af058a7558e892dde3c6b38c6240bb",
@@ -1114,7 +1455,7 @@
    "name": "Anheuser-Busch InBev SA/NV",
    "address": "0xB200000000000000000000c36ce081Dd09e86cA2",
    "supply": 418.0,
-   "liquidityUsd": 25238,
+   "liquidityUsd": 25092,
    "volume24hUsd": 0,
    "pythFeed": null,
    "status": "trading"
@@ -1124,8 +1465,8 @@
    "ticker": "NVAX",
    "name": "Novavax Inc",
    "address": "0xB200000000000000000000C597c476FCf9Aed3a8",
-   "supply": 252.26930751,
-   "liquidityUsd": 105,
+   "supply": 3202.26930751,
+   "liquidityUsd": 62,
    "volume24hUsd": 0,
    "pythFeed": null,
    "status": "issued"
@@ -1136,8 +1477,8 @@
    "name": "PDD Holdings Inc.",
    "address": "0xB200000000000000000000c8A7223510467D8563",
    "supply": 400.0,
-   "liquidityUsd": 26160,
-   "volume24hUsd": 199,
+   "liquidityUsd": 25673,
+   "volume24hUsd": 57,
    "pythFeed": "0xae69f62081eb15ae4f077397871a1cf29cacf75e7b1db740aed9074c1efd3fa4",
    "status": "trading"
   },
@@ -1147,8 +1488,8 @@
    "name": "Quantum Computing Inc.",
    "address": "0xb200000000000000000000CA425ab42e07C35bC3",
    "supply": 287.21009592,
-   "liquidityUsd": 194,
-   "volume24hUsd": 14,
+   "liquidityUsd": 195,
+   "volume24hUsd": 0,
    "pythFeed": "0x35df6acc91ade17065f757233443edee7b5046a4cd65748641f48d1c78e031b3",
    "status": "issued"
   },
@@ -1158,21 +1499,43 @@
    "name": "Bilibili Inc.",
    "address": "0xb200000000000000000000ca7C6D1438e7245eb6",
    "supply": 2350.0,
-   "liquidityUsd": 20540,
-   "volume24hUsd": 35,
+   "liquidityUsd": 204,
+   "volume24hUsd": 0,
    "pythFeed": "0x006d336e4cd222530a057ed307c619af1379a4dedfc4839dcbab413df956fbaa",
-   "status": "trading"
+   "status": "issued"
   },
   {
    "symbol": "UBERc",
    "ticker": "UBER",
    "name": "Uber Technologies, Inc.",
    "address": "0xb200000000000000000000cAE20cb1446462e24c",
-   "supply": 2100.0,
-   "liquidityUsd": 105442,
-   "volume24hUsd": 9,
+   "supply": 2142.10288127,
+   "liquidityUsd": 104862,
+   "volume24hUsd": 2587,
    "pythFeed": "0xc04665f62a0eabf427a834bb5da5f27773ef7422e462d40c7468ef3e4d39d8f1",
    "status": "trading"
+  },
+  {
+   "symbol": "PLc",
+   "ticker": "PL",
+   "name": "Planet Labs PBC",
+   "address": "0xB200000000000000000000cB6B2f4e33f0471556",
+   "supply": 170.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x562e632de00dd4ad4a70b024afc3e2a220c1b05116d58cf96089825303f94762",
+   "status": "issued"
+  },
+  {
+   "symbol": "RDWc",
+   "ticker": "RDW",
+   "name": "Redwire Corporation",
+   "address": "0xB200000000000000000000cd7dFaef0423F1f103",
+   "supply": 300.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x24799168878b008a944098996a0bfbe6cb980fcd93fd28bf5e24511850be8d10",
+   "status": "issued"
   },
   {
    "symbol": "AMCc",
@@ -1191,10 +1554,21 @@
    "name": "Applied Optoelectronics Inc",
    "address": "0xb200000000000000000000cf36D05963A3E2205c",
    "supply": 3118.06915254,
-   "liquidityUsd": 105659,
-   "volume24hUsd": 33,
+   "liquidityUsd": 107298,
+   "volume24hUsd": 4000,
    "pythFeed": "0xff68be691d07c6513247fd4e93a6d52b31e0ef7e4899acc43e59cb5c95b3fa76",
    "status": "trading"
+  },
+  {
+   "symbol": "AURc",
+   "ticker": "AUR",
+   "name": "Aurora Innovation, Inc.",
+   "address": "0xb200000000000000000000cF62D7125cC77D2F96",
+   "supply": 490.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x91d942b363c77592a40d4590a96283e9ad95c55ec40a06f57d9a840229786715",
+   "status": "issued"
   },
   {
    "symbol": "BIDUc",
@@ -1202,8 +1576,8 @@
    "name": "Baidu, Inc.",
    "address": "0xb200000000000000000000d2b7D9aeE52F6C6BEf",
    "supply": 405.0,
-   "liquidityUsd": 20817,
-   "volume24hUsd": 757,
+   "liquidityUsd": 25146,
+   "volume24hUsd": 65,
    "pythFeed": "0x9bdee8cb689424d01f6eaf7217adfcff65b51a30774a77fff8006c21c7059350",
    "status": "trading"
   },
@@ -1212,9 +1586,9 @@
    "ticker": "MCD",
    "name": "McDonald's Corporation",
    "address": "0xb200000000000000000000d2f4cf2f7DEBB244BB",
-   "supply": 536.66264349,
-   "liquidityUsd": 105912,
-   "volume24hUsd": 40970,
+   "supply": 649.82857876,
+   "liquidityUsd": 113659,
+   "volume24hUsd": 52491,
    "pythFeed": "0xd3178156b7c0f6ce10d6da7d347952a672467b51708baaf1a57ffe1fb005824a",
    "status": "trading"
   },
@@ -1224,8 +1598,8 @@
    "name": "Li Auto Inc.",
    "address": "0xb200000000000000000000D61eFD9F54A23ef9eB",
    "supply": 2852.0,
-   "liquidityUsd": 25276,
-   "volume24hUsd": 42,
+   "liquidityUsd": 26033,
+   "volume24hUsd": 0,
    "pythFeed": "0xb10d624c07226d795e9211c9ac95baf43b4a4234ac89cd319e3c72b20de92f99",
    "status": "trading"
   },
@@ -1234,9 +1608,9 @@
    "ticker": "AMZN",
    "name": "Amazon.com Inc.",
    "address": "0xb200000000000000000000d9192b6B456483C2E8",
-   "supply": 11418.50295316,
-   "liquidityUsd": 1253777,
-   "volume24hUsd": 11880686,
+   "supply": 8660.50295316,
+   "liquidityUsd": 758771,
+   "volume24hUsd": 13509144,
    "pythFeed": "0xb5d0e0fa58a1f8b81498ae670ce93c872d14434b72c364885d4fa1b257cbb07a",
    "status": "trading"
   },
@@ -1246,8 +1620,8 @@
    "name": "SAP SE",
    "address": "0xb200000000000000000000da6F64c306234127E0",
    "supply": 148.0,
-   "liquidityUsd": 26093,
-   "volume24hUsd": 21,
+   "liquidityUsd": 25588,
+   "volume24hUsd": 2,
    "pythFeed": "0x0ee2e3f1c7689e1abf957009f747228a30b47678c8e5844cb033cbcf790fa20b",
    "status": "trading"
   },
@@ -1267,7 +1641,7 @@
    "ticker": "TAP",
    "name": "Molson Coors Beverage Company",
    "address": "0xb200000000000000000000e0B9460c97F38f412F",
-   "supply": 51.0,
+   "supply": 610.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x05e6a47abeb8086932fffaca66b028aac114c26310f2279ef924362fdd4128e7",
@@ -1278,9 +1652,9 @@
    "ticker": "MRNA",
    "name": "Moderna, Inc.",
    "address": "0xB200000000000000000000e215e9B76ecBA02468",
-   "supply": 598.8769278,
-   "liquidityUsd": 114930,
-   "volume24hUsd": 71476,
+   "supply": 555.22420579,
+   "liquidityUsd": 111854,
+   "volume24hUsd": 94720,
    "pythFeed": "0x4083b0b1471123cf4d3e8edee7890940cafad866f06cadae638c23e555a1f4fc",
    "status": "trading"
   },
@@ -1289,7 +1663,7 @@
    "ticker": "ZBRA",
    "name": "Zebra Technologies Corporation",
    "address": "0xb200000000000000000000e2C4CB0F18B68Cc776",
-   "supply": 5.4,
+   "supply": 78.5,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xbe758135d2cea02b8c821e609cdc84d9c5c0e9d82a81b9534d3444b39fbf70bd",
@@ -1334,8 +1708,8 @@
    "name": "WeRide Inc.",
    "address": "0xb200000000000000000000e88EFe88D8aDE3f0dA",
    "supply": 7504.0,
-   "liquidityUsd": 20493,
-   "volume24hUsd": 137,
+   "liquidityUsd": 20717,
+   "volume24hUsd": 93,
    "pythFeed": null,
    "status": "trading"
   },
@@ -1345,8 +1719,8 @@
    "name": "Rocket Lab Corporation",
    "address": "0xb200000000000000000000e8E50CBbb9a3861a3C",
    "supply": 551.1199841,
-   "liquidityUsd": 2,
-   "volume24hUsd": 0,
+   "liquidityUsd": 16,
+   "volume24hUsd": 5,
    "pythFeed": "0x40589e289317e4fbd997b1a267606e20a1cc7c3e4689f9e5a5992957917816c8",
    "status": "issued"
   },
@@ -1366,9 +1740,9 @@
    "ticker": "MRVL",
    "name": "Marvell Technology, Inc.",
    "address": "0xB200000000000000000000eC3c4c7395Cc609813",
-   "supply": 1012.77923213,
-   "liquidityUsd": 113963,
-   "volume24hUsd": 96209,
+   "supply": 971.65659567,
+   "liquidityUsd": 112452,
+   "volume24hUsd": 128760,
    "pythFeed": "0x7aef4e90557add5289266340ccd1e1aa7a225f1220206b07aaf98e53101ce116",
    "status": "trading"
   },
@@ -1377,11 +1751,22 @@
    "ticker": "LITE",
    "name": "Lumentum Holdings Inc",
    "address": "0xB200000000000000000000eDA6C2c6F11E0F838f",
-   "supply": 241.92217355,
-   "liquidityUsd": 109544,
-   "volume24hUsd": 4035,
+   "supply": 231.70281963,
+   "liquidityUsd": 109148,
+   "volume24hUsd": 10019,
    "pythFeed": "0xfd7141d35093fb93e84d82507cc6a97775fe263bd8ecd8b7e2b940a6ae487979",
    "status": "trading"
+  },
+  {
+   "symbol": "FIZZc",
+   "ticker": "FIZZ",
+   "name": "National Beverage Corp.",
+   "address": "0xB200000000000000000000ee6fD7De967ea1A0DC",
+   "supply": 33.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
+   "status": "issued"
   },
   {
    "symbol": "CRWVc",
@@ -1389,8 +1774,8 @@
    "name": "CoreWeave, Inc.",
    "address": "0xB200000000000000000000F111184A74720787E6",
    "supply": 2605.05644622,
-   "liquidityUsd": 104646,
-   "volume24hUsd": 0,
+   "liquidityUsd": 104592,
+   "volume24hUsd": 1533,
    "pythFeed": "0x2a78b78189d6d6eff30a825e4698fd14a0b1ca659bb0079bb7e80521c0e8c75d",
    "status": "trading"
   },
@@ -1400,8 +1785,8 @@
    "name": "Eli Lilly & Co",
    "address": "0xB200000000000000000000f1a0F91e34892E4718",
    "supply": 130.21072031,
-   "liquidityUsd": 113803,
-   "volume24hUsd": 80921,
+   "liquidityUsd": 115572,
+   "volume24hUsd": 51381,
    "pythFeed": "0x70dcf5fd56553d0023693e4b590336a8c9bcfd0d98dd9f093b1f697820d98325",
    "status": "trading"
   },
@@ -1422,8 +1807,8 @@
    "name": "Hesai Group",
    "address": "0xb200000000000000000000f3049F4aa834b23b64",
    "supply": 2840.0,
-   "liquidityUsd": 25615,
-   "volume24hUsd": 11,
+   "liquidityUsd": 25671,
+   "volume24hUsd": 4,
    "pythFeed": null,
    "status": "trading"
   },
@@ -1432,7 +1817,7 @@
    "ticker": "GE",
    "name": "General Electric Company",
    "address": "0xb200000000000000000000F5049c6a6F3a47348d",
-   "supply": 6.2,
+   "supply": 78.9,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xe1d3115c6e7ac649faca875b3102f1000ab5e06b03f6903e0d699f0f5315ba86",
@@ -1444,8 +1829,8 @@
    "name": "Infosys Limited",
    "address": "0xb200000000000000000000F6b0417af5F52341FC",
    "supply": 2824.0,
-   "liquidityUsd": 25559,
-   "volume24hUsd": 29,
+   "liquidityUsd": 25774,
+   "volume24hUsd": 0,
    "pythFeed": null,
    "status": "trading"
   },
@@ -1454,9 +1839,9 @@
    "ticker": "TTWO",
    "name": "Take-Two Interactive Software, Inc.",
    "address": "0xB200000000000000000000f720C26062Bc3067Da",
-   "supply": 1619.3987293,
-   "liquidityUsd": 144107,
-   "volume24hUsd": 2036778,
+   "supply": 1502.15323234,
+   "liquidityUsd": 157642,
+   "volume24hUsd": 1804359,
    "pythFeed": "0x782a6a261306f01ab2ad004062a2832107360eefdcf8c83223e0ff7ca7ebde8d",
    "status": "trading"
   },
@@ -1465,7 +1850,7 @@
    "ticker": "CLSK",
    "name": "CleanSpark, Inc.",
    "address": "0xB200000000000000000000fa63cFFF5c794dbB95",
-   "supply": 370.0,
+   "supply": 4830.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x79e935bc10c55f2c36a08df1564afc5b33425c8dc80829dd954c67e63ed3374a",
@@ -1476,9 +1861,9 @@
    "ticker": "AVGO",
    "name": "Broadcom Inc.",
    "address": "0xB200000000000000000000Fc737aeA6196aB5a4c",
-   "supply": 1163.00284633,
-   "liquidityUsd": 128899,
-   "volume24hUsd": 152559,
+   "supply": 1141.88724823,
+   "liquidityUsd": 123119,
+   "volume24hUsd": 315345,
    "pythFeed": "0xd0c9aef79b28308b256db7742a0a9b08aaa5009db67a52ea7fa30ed6853f243b",
    "status": "trading"
   },
@@ -1487,7 +1872,7 @@
    "ticker": "BA",
    "name": "The Boeing Company",
    "address": "0xB200000000000000000000Fd10D35a781efB5C2F",
-   "supply": 12.0,
+   "supply": 152.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x8419416ba640c8bbbcf2d464561ed7dd860db1e38e51cec9baf1e34c4be839ae",
@@ -1498,9 +1883,9 @@
    "ticker": "MU",
    "name": "Micron Technology Inc.",
    "address": "0xb200000000000000000000Fd2f87532B90095211",
-   "supply": 1830.6864224,
-   "liquidityUsd": 465022,
-   "volume24hUsd": 8266172,
+   "supply": 1583.71128852,
+   "liquidityUsd": 449221,
+   "volume24hUsd": 7820415,
    "pythFeed": "0x152244dc24665ca7dd3f257b8f442dc449b6346f48235b7b229268cb770dda2d",
    "status": "trading"
   },
@@ -1509,7 +1894,7 @@
    "ticker": "VVV",
    "name": "Valvoline Inc",
    "address": "0xb200000000000000000000FEC679b39992F67627",
-   "supply": 53.0,
+   "supply": 641.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
@@ -1521,8 +1906,8 @@
    "name": "The Coca-Cola Company",
    "address": "0xb200000000000000000000ffef181DB6dC5ed6A3",
    "supply": 1502.0,
-   "liquidityUsd": 108751,
-   "volume24hUsd": 5393,
+   "liquidityUsd": 108795,
+   "volume24hUsd": 4702,
    "pythFeed": "0x9aa471dccea36b90703325225ac76189baf7e0cc286b8843de1de4f31f9caa7d",
    "status": "trading"
   },
@@ -1725,17 +2110,6 @@
    "status": "never"
   },
   {
-   "symbol": "PLNTc",
-   "ticker": "PLNT",
-   "name": "Planet Fitness, Inc.",
-   "address": "0xb20000000000000000000011b20aebe0Bd567F1c",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": null,
-   "status": "never"
-  },
-  {
    "symbol": "ALNTc",
    "ticker": "ALNT",
    "name": "Allient Inc.",
@@ -1755,17 +2129,6 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xf75c8eea6033c8100271292fa6f77d50347a8cd010959116fa0ac3ba7315e9b8",
-   "status": "never"
-  },
-  {
-   "symbol": "SMPLc",
-   "ticker": "SMPL",
-   "name": "The Simply Good Foods Company",
-   "address": "0xB2000000000000000000001409f816682b7772b7",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": null,
    "status": "never"
   },
   {
@@ -1835,17 +2198,6 @@
    "status": "never"
   },
   {
-   "symbol": "CORZc",
-   "ticker": "CORZ",
-   "name": "Core Scientific, Inc.",
-   "address": "0xB2000000000000000000001aaa9010Cd65f82c5E",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0x214fc87a8f0f5adc797fc1f7927e1040650366e8f943e20caf13ad0d6e806956",
-   "status": "never"
-  },
-  {
    "symbol": "STZc",
    "ticker": "STZ",
    "name": "Constellation Brands, Inc.",
@@ -1854,17 +2206,6 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xbcbe7f4f918381ad7891595dabea1c1a0b662e48cc533d48f308aa4883a0802d",
-   "status": "never"
-  },
-  {
-   "symbol": "CAVAc",
-   "ticker": "CAVA",
-   "name": "CAVA Group, Inc.",
-   "address": "0xb2000000000000000000001b6e407239EB31EDCf",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": null,
    "status": "never"
   },
   {
@@ -2081,6 +2422,17 @@
    "ticker": "OPNW",
    "name": "OpenWorld, Inc.",
    "address": "0xb2000000000000000000002a3E91E59fFc3CeD94",
+   "supply": 0.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
+   "status": "never"
+  },
+  {
+   "symbol": "VSTMc",
+   "ticker": "VSTM",
+   "name": "Verastem, Inc.",
+   "address": "0xb2000000000000000000002aF8913bDeef12eE0A",
    "supply": 0.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
@@ -2308,17 +2660,6 @@
    "status": "never"
   },
   {
-   "symbol": "BOOTc",
-   "ticker": "BOOT",
-   "name": "Boot Barn Holdings, Inc.",
-   "address": "0xB2000000000000000000003E5e2892158e25DD7b",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": null,
-   "status": "never"
-  },
-  {
    "symbol": "FIGSc",
    "ticker": "FIGS",
    "name": "FIGS, Inc.",
@@ -2360,28 +2701,6 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
-   "status": "never"
-  },
-  {
-   "symbol": "SWBIc",
-   "ticker": "SWBI",
-   "name": "Smith & Wesson Brands, Inc.",
-   "address": "0xb2000000000000000000003FE90a64263B7F9E74",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": null,
-   "status": "never"
-  },
-  {
-   "symbol": "CELHc",
-   "ticker": "CELH",
-   "name": "Celsius Holdings, Inc.",
-   "address": "0xB2000000000000000000004161B4168d03841511",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0x56954c7f2b1af2edc80212cb56924cfb0f5e076bba6bd0aeb8a78a67cb2b82ef",
    "status": "never"
   },
   {
@@ -2495,14 +2814,14 @@
    "status": "never"
   },
   {
-   "symbol": "AXONc",
-   "ticker": "AXON",
-   "name": "Axon Enterprise, Inc.",
-   "address": "0xb2000000000000000000004cc3E96cEb78541d33",
+   "symbol": "XNCRc",
+   "ticker": "XNCR",
+   "name": "Xencor, Inc.",
+   "address": "0xb2000000000000000000004bfc005c86Bb282E68",
    "supply": 0.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
-   "pythFeed": "0x9e2f2b1adb8ac673c4a8dd6f4e4bc7d289df5f1527efd593c69ffd866faaba44",
+   "pythFeed": null,
    "status": "never"
   },
   {
@@ -2536,17 +2855,6 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xa840894f11d120c1f72d37cb612dff446284b59c374cc27fbdb91d2e1415a84a",
-   "status": "never"
-  },
-  {
-   "symbol": "RXRXc",
-   "ticker": "RXRX",
-   "name": "Recursion Pharmaceuticals, Inc.",
-   "address": "0xb200000000000000000000501Ef81F911eB57656",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0x303e2b3c5ca84d33cad4b179ff2ee5a53cc2070b72655b0db4170ec19d799f82",
    "status": "never"
   },
   {
@@ -2605,28 +2913,6 @@
    "status": "never"
   },
   {
-   "symbol": "SBETc",
-   "ticker": "SBET",
-   "name": "Sharplink, Inc.",
-   "address": "0xb200000000000000000000559eC0BEdaacf436eA",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0x6b5bedda9e9d6354c5b93659cba6747d21b527437022da6e5f32e3b53e485a04",
-   "status": "never"
-  },
-  {
-   "symbol": "CLOVc",
-   "ticker": "CLOV",
-   "name": "Clover Health Investments, Corp.",
-   "address": "0xb20000000000000000000055e63C4c1cDC6b7A36",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0x604e6beab5541336b1668470fd5745fb40a797e45f3c543a45c731247c5d8ccf",
-   "status": "never"
-  },
-  {
    "symbol": "CADLc",
    "ticker": "CADL",
    "name": "Candel Therapeutics, Inc.",
@@ -2635,17 +2921,6 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
-   "status": "never"
-  },
-  {
-   "symbol": "FIGRc",
-   "ticker": "FIGR",
-   "name": "Figure Technology Solutions, Inc.",
-   "address": "0xb2000000000000000000005A41bef59807119850",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0xed3eb3353fd34a90ee3613defda80c11ae2b58c04ddcfd4ff351c3c66e9629b3",
    "status": "never"
   },
   {
@@ -2737,17 +3012,6 @@
    "status": "never"
   },
   {
-   "symbol": "YETIc",
-   "ticker": "YETI",
-   "name": "YETI Holdings, Inc.",
-   "address": "0xb200000000000000000000613C15F118DF2b189B",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": null,
-   "status": "never"
-  },
-  {
    "symbol": "REGNc",
    "ticker": "REGN",
    "name": "Regeneron Pharmaceuticals, Inc.",
@@ -2803,17 +3067,6 @@
    "status": "never"
   },
   {
-   "symbol": "PURRc",
-   "ticker": "PURR",
-   "name": "Hyperliquid Strategies Inc",
-   "address": "0xB20000000000000000000065ca0F772a5502E976",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0xb95c77565b8fcf080abfaee5fbd966e6732d9bb05ed7e839222c6352066929d8",
-   "status": "never"
-  },
-  {
    "symbol": "SMCIc",
    "ticker": "SMCI",
    "name": "Super Micro Computer, Inc.",
@@ -2836,17 +3089,6 @@
    "status": "never"
   },
   {
-   "symbol": "LUNRc",
-   "ticker": "LUNR",
-   "name": "Intuitive Machines, Inc.",
-   "address": "0xB200000000000000000000674E1325DBdF06B309",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0xd5385d0f9a7b6268a357094c841bec5834b02265cb3ac439e53963a55defb38f",
-   "status": "never"
-  },
-  {
    "symbol": "XYZc",
    "ticker": "XYZ",
    "name": "Block, Inc.",
@@ -2855,17 +3097,6 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x6d64b1981512c242162d6ba54f6bda35c59f726f2e075a42994fc9a33c6c2d55",
-   "status": "never"
-  },
-  {
-   "symbol": "PZZAc",
-   "ticker": "PZZA",
-   "name": "Papa John\u2019s International, Inc.",
-   "address": "0xb20000000000000000000068987dacde1dB79Cd4",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": null,
    "status": "never"
   },
   {
@@ -2888,6 +3119,17 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xa6fa5a4d8c9b0eb54f314df24f62382d0fd7817a0aebba8bcf5a8de833cac21d",
+   "status": "never"
+  },
+  {
+   "symbol": "KURAc",
+   "ticker": "KURA",
+   "name": "Kura Oncology, Inc.",
+   "address": "0xB2000000000000000000006B1E307720e41eA08C",
+   "supply": 0.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
    "status": "never"
   },
   {
@@ -2921,17 +3163,6 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xbe230eddb16aad5ad273a85e581e74eb615ebf67d378f885768d9b047df0c843",
-   "status": "never"
-  },
-  {
-   "symbol": "GLXYc",
-   "ticker": "GLXY",
-   "name": "Galaxy Digital Inc.",
-   "address": "0xB2000000000000000000006de7888c3FffD803ac",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0x67e031d1723e5c89e4a826d80b2f3b41a91b05ef6122d523b8829a02e0f563aa",
    "status": "never"
   },
   {
@@ -2990,17 +3221,6 @@
    "status": "never"
   },
   {
-   "symbol": "IBRXc",
-   "ticker": "IBRX",
-   "name": "ImmunityBio, Inc.",
-   "address": "0xB20000000000000000000077D13D6c79B6C11c5A",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": null,
-   "status": "never"
-  },
-  {
    "symbol": "PCTc",
    "ticker": "PCT",
    "name": "PureCycle Technologies, Inc.",
@@ -3020,17 +3240,6 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x2eb2da822ce9c90742c9133bc0aa94fa601210402ade6a35f0420865a378f876",
-   "status": "never"
-  },
-  {
-   "symbol": "ENPHc",
-   "ticker": "ENPH",
-   "name": "Enphase Energy, Inc.",
-   "address": "0xB2000000000000000000007a90b2D9Ed101035A8",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0x5ec583659f690a921cd7a5be9dd2730d67b2541528ca5b1ff99df3e5d44bbedb",
    "status": "never"
   },
   {
@@ -3089,17 +3298,6 @@
    "status": "never"
   },
   {
-   "symbol": "EATc",
-   "ticker": "EAT",
-   "name": "Brinker International, Inc.",
-   "address": "0xB200000000000000000000808E9CCA9ED8e4Da61",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": null,
-   "status": "never"
-  },
-  {
    "symbol": "RHc",
    "ticker": "RH",
    "name": "RH",
@@ -3141,6 +3339,17 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x05b37d23cbccc22f3eb1a678e79ca9e10cf3d087225ebfaad0109491656e8bb7",
+   "status": "never"
+  },
+  {
+   "symbol": "GERNc",
+   "ticker": "GERN",
+   "name": "Geron Corporation",
+   "address": "0xB2000000000000000000008310362a22b2F33304",
+   "supply": 0.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
    "status": "never"
   },
   {
@@ -3188,17 +3397,6 @@
    "status": "never"
   },
   {
-   "symbol": "UAAc",
-   "ticker": "UAA",
-   "name": "Under Armour, Inc.",
-   "address": "0xb200000000000000000000879A74C76C73a27d71",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": null,
-   "status": "never"
-  },
-  {
    "symbol": "PLAYc",
    "ticker": "PLAY",
    "name": "Dave & Buster\u2019s Entertainment, Inc.",
@@ -3218,17 +3416,6 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xd66fd5fb5d53b65340d1772cf658d451eb9dd8f528f6433743cd87f51f43638c",
-   "status": "never"
-  },
-  {
-   "symbol": "Wc",
-   "ticker": "W",
-   "name": "Wayfair Inc.",
-   "address": "0xb20000000000000000000089BC72C3E637a02AdB",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": null,
    "status": "never"
   },
   {
@@ -3262,17 +3449,6 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0x3b00df0661ccb3109d11ff301c1aa4e88b8d647cb477b089ba225149e6e1b7bb",
-   "status": "never"
-  },
-  {
-   "symbol": "TTDc",
-   "ticker": "TTD",
-   "name": "The Trade Desk, Inc.",
-   "address": "0xB2000000000000000000008baF7bb82e4C37743f",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0x0ad2003fcf837c63f83ce1238efaadce0976ef93d4b3b0befbbf5e196945c385",
    "status": "never"
   },
   {
@@ -3353,25 +3529,14 @@
    "status": "never"
   },
   {
-   "symbol": "WOLFc",
-   "ticker": "WOLF",
-   "name": "Wolfspeed, Inc.",
-   "address": "0xB2000000000000000000008Df9Bc22Db1d7dA2a5",
+   "symbol": "CELCc",
+   "ticker": "CELC",
+   "name": "Celcuity Inc.",
+   "address": "0xb2000000000000000000008f7ee7D4321CEcF830",
    "supply": 0.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
-   "pythFeed": "0xf23c1137cf7d21fb6b6387e155536f25feea7a81ae4345407c2629ee397aa490",
-   "status": "never"
-  },
-  {
-   "symbol": "OKLOc",
-   "ticker": "OKLO",
-   "name": "Oklo Inc.",
-   "address": "0xB2000000000000000000009188EDFd2FCc8cc81e",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0x0d283a095e94dff4d4e607614ed686eb53e548238fb3af231148c276ecefe83e",
+   "pythFeed": null,
    "status": "never"
   },
   {
@@ -3427,28 +3592,6 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
-   "status": "never"
-  },
-  {
-   "symbol": "SMRc",
-   "ticker": "SMR",
-   "name": "NuScale Power Corporation",
-   "address": "0xb200000000000000000000978546Fe604b8dcbC6",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0x69155365daba71df19c2c0416467b64581052cfa75f44b77f352a92698b81639",
-   "status": "never"
-  },
-  {
-   "symbol": "VKTXc",
-   "ticker": "VKTX",
-   "name": "Viking Therapeutics, Inc.",
-   "address": "0xb200000000000000000000979eF4Dd6A001b58b1",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0x0feebc96a29156fc192d1a67e28a1cc622e2b614d5c2eb9c822a6466345627b3",
    "status": "never"
   },
   {
@@ -3595,10 +3738,21 @@
    "status": "never"
   },
   {
-   "symbol": "TDOCc",
-   "ticker": "TDOC",
-   "name": "Teladoc Health, Inc.",
-   "address": "0xB200000000000000000000A49b5EED0c1CF792BA",
+   "symbol": "INCYc",
+   "ticker": "INCY",
+   "name": "Incyte Corporation",
+   "address": "0xb200000000000000000000A2fda6767891924F2d",
+   "supply": 0.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": "0x7815579f89646eef8d679057e84ffa69158e3f5f1bfa5b5cbd9a65e38a4c2a3a",
+   "status": "never"
+  },
+  {
+   "symbol": "EXELc",
+   "ticker": "EXEL",
+   "name": "Exelixis, Inc.",
+   "address": "0xB200000000000000000000a396b64e3df80d5f0f",
    "supply": 0.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
@@ -3606,10 +3760,10 @@
    "status": "never"
   },
   {
-   "symbol": "KODKc",
-   "ticker": "KODK",
-   "name": "Eastman Kodak Company",
-   "address": "0xb200000000000000000000a63E35E673e3776B88",
+   "symbol": "TDOCc",
+   "ticker": "TDOC",
+   "name": "Teladoc Health, Inc.",
+   "address": "0xB200000000000000000000A49b5EED0c1CF792BA",
    "supply": 0.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
@@ -3771,17 +3925,6 @@
    "status": "never"
   },
   {
-   "symbol": "RUNc",
-   "ticker": "RUN",
-   "name": "Sunrun Inc.",
-   "address": "0xb200000000000000000000b1b9200405Fb52A8cF",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": null,
-   "status": "never"
-  },
-  {
    "symbol": "OWLc",
    "ticker": "OWL",
    "name": "Blue Owl Capital Inc.",
@@ -3819,17 +3962,6 @@
    "ticker": "AAP",
    "name": "Advance Auto Parts, Inc.",
    "address": "0xB200000000000000000000B576d2d93De1e93c8e",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": null,
-   "status": "never"
-  },
-  {
-   "symbol": "SGc",
-   "ticker": "SG",
-   "name": "Sweetgreen, Inc.",
-   "address": "0xB200000000000000000000b57f99Acec3A7490D0",
    "supply": 0.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
@@ -3947,6 +4079,17 @@
    "status": "never"
   },
   {
+   "symbol": "SMMTc",
+   "ticker": "SMMT",
+   "name": "Summit Therapeutics Inc.",
+   "address": "0xb200000000000000000000Bd5C201c8b3030EfC2",
+   "supply": 0.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
+   "status": "never"
+  },
+  {
    "symbol": "QSc",
    "ticker": "QS",
    "name": "QuantumScape Corporation",
@@ -3988,17 +4131,6 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": null,
-   "status": "never"
-  },
-  {
-   "symbol": "RGTIc",
-   "ticker": "RGTI",
-   "name": "Rigetti Computing, Inc.",
-   "address": "0xb200000000000000000000C22fFF2785Bb27b39A",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0x20aead6dcd4da8321806ce377107952863632fb25f43ec03c36ffd575ac7e708",
    "status": "never"
   },
   {
@@ -4101,17 +4233,6 @@
    "status": "never"
   },
   {
-   "symbol": "PLc",
-   "ticker": "PL",
-   "name": "Planet Labs PBC",
-   "address": "0xB200000000000000000000cB6B2f4e33f0471556",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0x562e632de00dd4ad4a70b024afc3e2a220c1b05116d58cf96089825303f94762",
-   "status": "never"
-  },
-  {
    "symbol": "DNAc",
    "ticker": "DNA",
    "name": "Ginkgo Bioworks Holdings, Inc.",
@@ -4123,14 +4244,14 @@
    "status": "never"
   },
   {
-   "symbol": "RDWc",
-   "ticker": "RDW",
-   "name": "Redwire Corporation",
-   "address": "0xB200000000000000000000cd7dFaef0423F1f103",
+   "symbol": "TNGXc",
+   "ticker": "TNGX",
+   "name": "Tango Therapeutics, Inc.",
+   "address": "0xb200000000000000000000cD740c7A29AfAe38a4",
    "supply": 0.0,
    "liquidityUsd": 0,
    "volume24hUsd": 0,
-   "pythFeed": "0x24799168878b008a944098996a0bfbe6cb980fcd93fd28bf5e24511850be8d10",
+   "pythFeed": null,
    "status": "never"
   },
   {
@@ -4164,17 +4285,6 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xd41eeeb414e39be931a2a49df678f11b6b4d5479d4e4dcb5b9b09c0b0a301480",
-   "status": "never"
-  },
-  {
-   "symbol": "AURc",
-   "ticker": "AUR",
-   "name": "Aurora Innovation, Inc.",
-   "address": "0xb200000000000000000000cF62D7125cC77D2F96",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": "0x91d942b363c77592a40d4590a96283e9ad95c55ec40a06f57d9a840229786715",
    "status": "never"
   },
   {
@@ -4387,6 +4497,17 @@
    "status": "never"
   },
   {
+   "symbol": "OLMAc",
+   "ticker": "OLMA",
+   "name": "Olema Oncology, Inc.",
+   "address": "0xB200000000000000000000E27eE68303D79914F1",
+   "supply": 0.0,
+   "liquidityUsd": 0,
+   "volume24hUsd": 0,
+   "pythFeed": null,
+   "status": "never"
+  },
+  {
    "symbol": "CCc",
    "ticker": "CC",
    "name": "The Chemours Company",
@@ -4483,17 +4604,6 @@
    "liquidityUsd": 0,
    "volume24hUsd": 0,
    "pythFeed": "0xd54d8d4e3774ea53660e660ecd03aa9daa31eed9b7e67d1a2aed3095b3e6720d",
-   "status": "never"
-  },
-  {
-   "symbol": "FIZZc",
-   "ticker": "FIZZ",
-   "name": "National Beverage Corp.",
-   "address": "0xB200000000000000000000ee6fD7De967ea1A0DC",
-   "supply": 0.0,
-   "liquidityUsd": 0,
-   "volume24hUsd": 0,
-   "pythFeed": null,
    "status": "never"
   },
   {
