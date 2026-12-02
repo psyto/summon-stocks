@@ -88,3 +88,60 @@ jobs:
       - name: Guard log
         if: always() && steps.wait.outputs.skip != 'true'
         run: tail -40 guard.log || true
+
+  # Films the summoning from the page for the submission video (the recorder's "live" part sends nothing):
+  # it opens the next stock's round at 09:55 New York and captions each state until 20 s after the fill. The mp4
+  # is a run artifact (live-TICKER). Its failure never touches the summoning job. A run started by hand with
+  # "now", or one that starts after 10:30 (the second Worker start waits behind the first), records nothing.
+  record:
+    # not in the public copy (psyto/summon-stocks): it has no demo secrets
+    if: github.repository != 'psyto/summon-stocks' && (github.event_name == 'schedule' || !inputs.now)
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      DEMO_MNEMONIC: ${{ secrets.DEMO_MNEMONIC }}
+    steps:
+      - name: Wait for 09:55 New York (summoning days only)
+        id: wait
+        run: |
+          case "$(TZ=America/New_York date +%u)" in 2|4) ;; *) echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0;; esac
+          at=$(TZ=America/New_York date -d "09:55" +%s)
+          end=$(TZ=America/New_York date -d "10:30" +%s)
+          now=$(date +%s)
+          if [ "$now" -ge "$end" ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$now" -lt "$at" ]; then sleep $(( at - now )); fi
+      - uses: actions/checkout@v4
+        if: steps.wait.outputs.skip != 'true'
+      - uses: actions/setup-node@v4
+        if: steps.wait.outputs.skip != 'true'
+        with:
+          node-version: 24
+      - name: Install
+        if: steps.wait.outputs.skip != 'true'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          npm ci
+          cd web && npm ci
+      - name: Which stock
+        id: ticker
+        if: steps.wait.outputs.skip != 'true'
+        run: |
+          t="${{ inputs.ticker }}"
+          t=${t:-$(npx tsx ts/next-ticker.ts)}
+          echo "ticker: ${t:-none left}"
+          echo "t=$t" >> "$GITHUB_OUTPUT"
+      - name: Record the live page
+        if: steps.wait.outputs.skip != 'true' && steps.ticker.outputs.t != ''
+        run: |
+          # summon.fabrknt.com refuses US addresses (GitHub's runners), so the page is served here by wrangler,
+          # reading the same chain; GEO_BLOCK=off as in local development
+          cd web && printf 'GEO_BLOCK=off\n' > .dev.vars && npm run build
+          nohup npx wrangler dev --port 8790 > wrangler.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf http://localhost:8790/ > /dev/null && break; sleep 2; done
+          BASE_URL=http://localhost:8790 TICKER=${{ steps.ticker.outputs.t }} LIVE_MINUTES=40 npx tsx e2e/demo.video.mts live ../live.mp4
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.ticker.outputs.t != ''
+        with:
+          name: live-${{ steps.ticker.outputs.t }}
+          path: live.mp4
+          if-no-files-found: ignore
