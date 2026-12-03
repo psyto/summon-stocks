@@ -106,9 +106,9 @@ export type RoundState = (typeof STATES)[number];
 export const POLICY_REGISTRY = "0x8453000000000000000000000000000000000002" as const;
 
 /** EIP-712 intent: a signature, not a payment. */
-/** Base Builder Code (ERC-8021), from Base Dashboard. It is public: every transaction carries it. Empty
- * until the project is registered; then the page's transactions (not the demo scripts') are attributed. */
-export const BUILDER_CODE = "";
+/** Base Builder Code (ERC-8021), from Base Dashboard (registered 2026-12-03). It is public: every transaction
+ * the page sends carries it; the demo scripts' do not. */
+export const BUILDER_CODE = "bc_6vvbpojx";
 
 /** v2 (2026-11-08) signs the token's contract address too: Base's docs say to identify a stock by address,
  * because its symbol can be changed. v1 signatures no longer verify. */

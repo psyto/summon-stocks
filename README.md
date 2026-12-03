@@ -286,8 +286,8 @@ fetchers may read that page and its card from anywhere, since X's runs from the 
 closed to US visitors. `/api/elsewhere` gives the register its Hyperliquid marks. It checks each EIP-712 signature. An intent names the stock by ticker and by its B20
 contract address, and the address must match the snapshot: Base's docs say to identify a stock by address,
 because its symbol can be changed. The Worker keeps one intent per wallet per stock, and refuses the project's own demo wallets, so the board never counts them. Each network may write 20
-intents an hour and add 5 new wallets a day. The page's transactions carry a Base Builder Code (ERC-8021)
-once one is registered (`BUILDER_CODE` in `web/src/chain.ts`, empty for now); the demo scripts' do not. The whole site, page and API, is closed to US visitors
+intents an hour and add 5 new wallets a day. The page's transactions carry the project's Base Builder Code
+(ERC-8021, `BUILDER_CODE` in `web/src/chain.ts`); the demo scripts' do not. The whole site, page and API, is closed to US visitors
 (HTTP 451): Coinbase tokenized stocks are not offered to US persons, and projects that enable trading for
 US users are out of scope. `npm run test:worker` checks these rules. The design notes are in
 [docs/design.md](docs/design.md).
