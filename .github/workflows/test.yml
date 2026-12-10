@@ -50,8 +50,11 @@ jobs:
         with:
           node-version: 24
           cache: npm
-          cache-dependency-path: web/package-lock.json
-      - run: npm ci
+          cache-dependency-path: |
+            package-lock.json
+            web/package-lock.json
+      - name: Install (the root too, since web/ imports ../ts, which needs viem and market-state)
+        run: npm ci --prefix .. && npm ci
       - name: Typecheck web/
         run: npx tsc --noEmit -p .
       - name: Worker tests
