@@ -1,5 +1,7 @@
 # Summon
 
+[![test](https://github.com/psyto/summon-stocks/actions/workflows/test.yml/badge.svg)](https://github.com/psyto/summon-stocks/actions/workflows/test.yml)
+
 **Backers bring a stock onto Base.**
 
 **Try it: [summon.fabrknt.com](https://summon.fabrknt.com)** (Base Sepolia only, test USDC; signing an intent is free and needs no gas) · **[Demo video, 6 min](docs/demo/summon-demo.mp4)**
