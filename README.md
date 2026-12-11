@@ -9,6 +9,11 @@
 Coinbase has registered 478 tokenized stocks (B20) on Base. 242 of them have never been minted (2026-12-04), and some
 that were minted (DJT, AMC, RIVN) have no pool to trade in.
 
+On Base Sepolia, seven demo stocks have been summoned so far (GME, RIVN, SOFI, RDDT, ZM, DELL, EBAY). The last three
+filled with no one at the keyboard, at 10:00 New York on a summoning day: sZM on 2026-11-24, sDELL on 12-01 and
+sEBAY on 12-08 ([fill](https://sepolia.basescan.org/tx/0x90ce3ec1fcce024017ae9e47e8d103da74fa7429518932f1512e067a64bf0341)).
+On 12-10 sSMCI's round refused to start on a price it could not trust (see "Known limits").
+
 Summon is a primary-market primitive for tokenized stocks. Committed demand becomes a fill and a pool only
 when the stock's market conditions hold onchain. The round contract checks them at every auction start and
 fill, caps the price, refunds if nothing fills, and is the only thing that can create the stock's pool. It
@@ -76,6 +81,7 @@ and is taken apart for its backers. The last 3 minutes are the scheduled job's o
 | Telegram alerts (`web/worker/alerts.ts`) | built 2026-11-12: follow a demo stock with the bot, hear when its round changes and 15 minutes before its summoning. Checked against a local Worker reading Base Sepolia (`/start RDDT` answered with the funded sRDDT round) and in the Worker tests with a stand-in Telegram. Off until a bot token is set: the bot is not created yet |
 | Gas sponsorship (`web/worker/paymaster.ts`) | built 2026-11-12: Base Account's transactions are sponsored through the CDP Paymaster, so a visitor needs no testnet ETH, and an order's steps go as one batch. The proxy sponsors only calls to Summon's contracts or the factory's rounds. Checked on Base Sepolia with a Coinbase Smart Wallet holding 0 ETH: it opened an sAMC round and pledged in one batch ([open](https://sepolia.basescan.org/tx/0xe33e3be943e08100020a980022382d7e3d772c91ff1c0c60ee56feca35e754d2), [pledge](https://sepolia.basescan.org/tx/0x434eb7b3b4ef76bf1e7a40fa052e6684aa498115bdb4209442fa74a425ee2e21); `web/e2e/sponsored.e2e.mts`). The passkey sign-in itself is the visitor's |
 | Demo video (`web/e2e/demo.video.mts`) | recorder built 2026-11-12: Chromium through puppeteer against the page, every transaction real, a wallet whose demo keys sign in Node, captions and chapter cards, no scrolling on camera. **Recorded 2026-11-12 (ET), 6 min: [docs/demo/summon-demo.mp4](docs/demo/summon-demo.mp4)**. Now, the register (an intent opens sRDDT's round), checking a signature and choosing a wallet, the pledges, the summoning with follow, Telegram and share, sRDDT's auction and fill, trading and a halt, sSOFI's 2:1 split (`CorporateActionWindow`, then `StaleMultiplier` and `realign`), sRIVN after the close at 1.00%, the LP unwind and My summons |
+| Tests and CI (`.github/workflows/test.yml`) | added 2026-12-10: every push runs `forge test` (59 tests), the scripts' typecheck, and the site's typecheck and Worker tests, in the public repo too (no keys, no network writes); the badge above is its state. The off-chain steps of a summoning (the window, the 12-hour check, the next ticker) have no unit tests yet: they are checked by the scheduled runs themselves |
 | Demand from elsewhere | **Hyperliquid built 2026-11-11**: a register cell not yet trading on Base gets a hairline tick when its HIP-3 perp has $100K or more of open interest or 24 h volume (29 cells on 11-11), and the detail shows both amounts and when they were read (`/api/elsewhere`, read at most every 5 minutes, through `ts/hip3.ts`, which the guard uses too). Robinhood Chain token supply is next. Display only: fills still price from Pyth. Counts are under "The numbers" |
 
 First use (2026-11-07, with v1 intents; v2 also signs the token address, so that intent is to be signed
@@ -360,6 +366,20 @@ check covers only the halts.
 - [Uniswap v4-core](https://github.com/Uniswap/v4-core) v4.0.0,
   [pyth-sdk-solidity](https://github.com/pyth-network/pyth-sdk-solidity) v2.2.0,
   [base-std](https://github.com/base/base-std) v1.1.0.
+
+## Known limits
+
+- **Thin price books stop a summoning.** On testnet the guard prices a stock from its Hyperliquid HIP-3
+  market and posts half the book's impact spread as the confidence. A round refuses a price wider than 50 bp
+  (`maxConfBps`). On 2026-12-10 SMCI's book gave about ±80 bp, so `startAuction` reverted with
+  `PythConfTooWide` and the round stayed funded. That is the rule working, but a stock with a thin book cannot
+  be summoned until a real equity oracle replaces the guard's feed.
+- **GitHub's schedule is late**, by up to a day. The site's Worker starts each summoning 15 and 10 minutes
+  ahead, and e2e reads the chain before any write, so a late or second start does nothing.
+- **Who fills on mainnet is open**: an issuer or authorized participant minting into a funded round (see
+  "Open question: who fills").
+- No outside users yet: the live register holds no intents (`/api/demand`, checked 2026-12-11), and every
+  pledge counted on 2026-11-25 came from the project's own wallets.
 
 ## Built during the season
 
