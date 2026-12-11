@@ -4,7 +4,7 @@
 
 **Backers bring a stock onto Base.**
 
-**Try it: [summon.fabrknt.com](https://summon.fabrknt.com)** (Base Sepolia only, test USDC; signing an intent is free and needs no gas) · **[Demo video, 6 min](docs/demo/summon-demo.mp4)**
+**Try it: [summon.fabrknt.com](https://summon.fabrknt.com)** (Base Sepolia only, test USDC; signing an intent is free and needs no gas) · **[Demo video, 9 min](docs/demo/summon-demo.mp4)**
 
 Coinbase has registered 478 tokenized stocks (B20) on Base. 242 of them have never been minted (2026-12-04), and some
 that were minted (DJT, AMC, RIVN) have no pool to trade in.
@@ -53,10 +53,11 @@ session is closed.
 Built for Base's [Stocks Maxxing](https://www.base.org/stocksmaxxing) season (Programmable Stock Markets
 track). **Testnet only (Base Sepolia).** Mainnet data is only read and shown.
 
-**Demo video (6 min): [docs/demo/summon-demo.mp4](docs/demo/summon-demo.mp4).** Recorded from the page on
+**Demo video (9 min): [docs/demo/summon-demo.mp4](docs/demo/summon-demo.mp4).** The first 6 minutes were recorded from the page on
 2026-11-12 (ET), every transaction real on Base Sepolia: a signed intent opens a round, backers pledge, the
 summoning's auction fills, the pool trades, stops for a halt and a 2:1 split, charges 1.00% after the close,
-and is taken apart for its backers.
+and is taken apart for its backers. The last 3 minutes are the scheduled job's own recording of the live page on
+2026-12-08 (ET): sEBAY's round, pledged and filled at 10:00 New York with no one at the keyboard ([fill](https://sepolia.basescan.org/tx/0x90ce3ec1fcce024017ae9e47e8d103da74fa7429518932f1512e067a64bf0341)), then trading at 0.30%.
 
 ## Status
 
