@@ -10,7 +10,8 @@
     "fund": "tsx ts/fund.ts",
     "swap": "tsx ts/swap.ts",
     "demo": "tsx ts/demo.ts",
-    "keeper": "tsx ts/keeper.ts"
+    "keeper": "tsx ts/keeper.ts",
+    "test": "tsx --test ts/test/*.test.ts"
   },
   "dependencies": {
     "@fabrknt/market-state": "github:fabrknt/market-state#v0.4.2",

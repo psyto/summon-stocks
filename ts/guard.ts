@@ -17,16 +17,17 @@
  *   npm run guard
  *   npm run guard -- --quote GME SOFI   # print the prices it would post, and write nothing
  */
-import { GUARD_FEED_MAX_AGE_SECONDS, NASDAQ_HALTS_URL, marketStateFor, parseNasdaqFeed, type GuardPolicy } from "@fabrknt/market-state";
+import { GUARD_FEED_MAX_AGE_SECONDS, NASDAQ_HALTS_URL, marketStateFor, parseNasdaqFeed } from "@fabrknt/market-state";
 import { parseAbi, type Hex } from "viem";
 import { guardFeedAbi, marketAbi, STATES } from "./abi.js";
 import { deployment, publicClient, wallet } from "./env.js";
 import { hip3Markets, hlInfo } from "./hip3.js";
+import { feedArgs, GUARD_POLICY, quoteFromCtxs, stateWrite, PRICE_EXPO, type Quote } from "./quote.js";
 
 const INTERVAL_SECONDS = Number(process.env.GUARD_INTERVAL ?? "30"); // rounds accept prices up to 60 s old
 const HEARTBEAT_SECONDS = 240; // under the rounds' maxGuardAge of 300 s
 const HALTS_EVERY_SECONDS = 60; // the Trade Halt RSS page: "do not query the data more than once a minute"
-const policy: GuardPolicy = { market: { haltSync: true, issuerSync: false, badPrintBandBps: 0, session: "core-hours", maxStateAgeSeconds: 300 } };
+const policy = GUARD_POLICY;
 const factoryAbi = parseAbi(["function latestRound(address) view returns (address)"]);
 const roundAbi = parseAbi(["function state() view returns (uint8)"]);
 
@@ -64,11 +65,10 @@ async function tick() {
   for (const x of demos()) {
     const s = marketStateFor(policy, x.ticker, now, { halts: feed.halts, fetchedAt: feed.publishedAt }, GUARD_FEED_MAX_AGE_SECONDS);
     const cur = await pc.readContract({ address: d.marketState, abi: marketAbi, functionName: "stateOf", args: [x.address] });
-    const same = cur.halted === s.halted && cur.reason === s.reason && cur.resumeAfter === BigInt(s.resumeAfter);
     if (!s.halted) open.push(x);
-    // closed and already recorded closed (or never written): nothing to write
-    if (s.halted && (same || cur.updatedAt === 0n)) continue;
-    if (!same) {
+    // closed and already recorded closed (or never written): nothing to write (ts/quote.ts)
+    const act = stateWrite(cur, s, now, HEARTBEAT_SECONDS);
+    if (act === "set") {
       const hash = await op.writeContract({
         address: d.marketState,
         abi: marketAbi,
@@ -77,7 +77,7 @@ async function tick() {
       });
       await pc.waitForTransactionReceipt({ hash });
       console.log(new Date().toISOString(), x.ticker, s.halted ? `halted (${s.detail})` : "open", "setState", hash);
-    } else if (now - Number(cur.updatedAt) >= HEARTBEAT_SECONDS) {
+    } else if (act === "heartbeat") {
       toConfirm.push(x.address);
     }
   }
@@ -101,22 +101,14 @@ async function postPrice(x: Demo, now: number) {
   if (st !== "Funded" && st !== "Auction") return;
   const op = wallet("operator");
   const q = await quote(x.ticker);
-  const price = BigInt(Math.round(q.last * 1e5));
-  // no published spread: say 10 bp, under the rounds' 50 bp confidence limit
-  const conf = q.halfSpread !== undefined ? BigInt(Math.round(q.halfSpread * 1e5)) : price / 1000n;
+  const { price, conf } = feedArgs(q); // no published spread: 10 bp, under the rounds' 50 bp limit
   const posted = await op.writeContract({
     address: d.guardFeed,
     abi: guardFeedAbi,
     functionName: "post",
-    args: [x.priceId, price, conf, -5, BigInt(now)],
+    args: [x.priceId, price, conf, PRICE_EXPO, BigInt(now)],
   });
   console.log(`  posted ${x.ticker} $${q.last} ±${Number(conf) / 1e5} for its ${st} round (${q.source})`, posted);
-}
-
-interface Quote {
-  last: number;
-  halfSpread?: number;
-  source: string;
 }
 
 /**
@@ -144,13 +136,7 @@ async function dexOf(symbol: string): Promise<string> {
 async function hyperliquidQuote(symbol: string): Promise<Quote> {
   const dex = await dexOf(symbol);
   const [meta, ctxs] = (await hlInfo({ type: "metaAndAssetCtxs", dex })) as [{ universe: { name: string }[] }, { oraclePx: string; impactPxs?: string[] | null }[]];
-  const i = meta.universe.findIndex((a) => a.name === `${dex}:${symbol}`);
-  const ctx = ctxs[i];
-  const last = Number(ctx?.oraclePx);
-  if (i < 0 || !Number.isFinite(last) || last <= 0) throw new Error(`no usable oracle price for ${dex}:${symbol}`);
-  const [bid, ask] = (ctx!.impactPxs ?? []).map(Number);
-  const halfSpread = bid !== undefined && ask !== undefined && ask >= bid && bid > 0 ? (ask - bid) / 2 : undefined;
-  return { last, halfSpread, source: `Hyperliquid HIP-3 ${dex}:${symbol} oracle` };
+  return quoteFromCtxs(dex, symbol, meta, ctxs);
 }
 
 /**

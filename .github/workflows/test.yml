@@ -1,4 +1,4 @@
-# The tests, on every push and pull request: the contracts (forge test), the scripts' types, and the site's
+# The tests, on every push and pull request: the contracts (forge test), the scripts' types and tests, and the site's
 # types and Worker tests. Needs no secrets and touches no chain, so it runs in the public copy
 # (psyto/summon-stocks) too, unlike summon.yml.
 name: test
@@ -37,6 +37,8 @@ jobs:
       - run: npm ci
       - name: Typecheck ts/
         run: npm run typecheck
+      - name: Script tests (the guard's price and state decisions, the halts feed, HIP-3, reverts, the schedule)
+        run: npm test
 
   web:
     runs-on: ubuntu-latest
