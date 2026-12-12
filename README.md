@@ -2,12 +2,14 @@
 
 [![test](https://github.com/psyto/summon-stocks/actions/workflows/test.yml/badge.svg)](https://github.com/psyto/summon-stocks/actions/workflows/test.yml)
 
-**Backers bring a stock onto Base.**
+**A community rallies behind a stock and brings it onto Base.**
 
 **Try it: [summon.fabrknt.com](https://summon.fabrknt.com)** (Base Sepolia only, test USDC; signing an intent is free and needs no gas) · **[Video, 2 min](https://youtu.be/EbVunjWdjHs)** · [full demo, 9 min](docs/demo/summon-demo.mp4)
 
-Coinbase has registered 478 tokenized stocks (B20) on Base. 242 of them have never been minted (2026-12-04), and some
-that were minted (DJT, AMC, RIVN) have no pool to trade in.
+Coinbase has registered 478 tokenized stocks (B20) on Base, and only 39 have a Base pool of $10K or more to trade in
+(2026-12-04). 242 have never been minted, and most that were minted (DJT, AMC, RIVN among them) have no real pool.
+No token, no pool, no trades, so no demand anyone can see. Summon flips the order: backers commit first, and
+the stock arrives with a pool they own.
 
 On Base Sepolia, seven demo stocks have been summoned so far (GME, RIVN, SOFI, RDDT, ZM, DELL, EBAY). The last three
 filled with no one at the keyboard, at 10:00 New York on a summoning day: sZM on 2026-11-24, sDELL on 12-01 and
@@ -74,7 +76,7 @@ and is taken apart for its backers. The last 3 minutes are the scheduled job's o
 | Price math (`src/SummonPrice.sol`, spec 5.1) | done, with tests: split invariance, dividend multiplier, fuzzed rounding |
 | Round, factory, pool hook, swap (`src/SummonRound.sol`, `SummonFactory.sol`, `SummonHook.sol`, `SummonSwap.sol`) | done, 53 tests: the hook refusing an address without its permission bits, each fill condition failing alone, pledge cap, target bounds (10 to 10^9 USDC), a pool seed of at least 10^4 token units, no auction past the deadline, withdraw rules, expiry and refunds, claims under transfer policies, LP unwind, pool initialization and liquidity restricted to the round, a fill's price published after the auction started, on a Pyth listing the first print after a time the block sets, round terms of at most 30 days with a round behind pace replaceable (and cancelled) after a day, swaps stopped while the issuer pauses or its registry disagrees with the token on the multiplier, the router trading only Summon pools, the guard price feed, trading the summoned pool, and the pool that knows the stock's market (below). Removing any of 8 fill checks, or any of the hook's 6 rules, makes a test fail |
 | Stock-aware pool (`SummonHook`, `SummonRound.realign`, spec 5.5 and 5.5a, r4) | built 2026-11-08, deployed 2026-11-11, **first trade 2026-11-11 (ET)**: alice bought sGME with 1 tUSDC in the summoned pool and the hook charged 0.30%, the open-session fee ([swap](https://sepolia.basescan.org/tx/0x973b9bcb0b1f11fdf94de03e9219c4c6e1fc6fe98e535c7ff46179a193c510cd), `npm run swap`); after the close it charged 1.00% ([swap](https://sepolia.basescan.org/tx/0x524cf5d54318c305b6e4d14bf354647f82c2bc16b8a76b3e45e8afd539b8e946)). The rules: no swaps in a corporate action window, while the multiplier differs from the one the pool was priced at, or while the listing exchange has the stock halted; a 1.00% fee instead of 0.30% while the session is closed or the guard is quiet; after a split or a dividend in shares, anyone can `realign` the backers' pool to the new multiplier, so the first trader cannot take the difference. No fills in the first 15 and last 25 minutes of the session, while US LULD bands are doubled (market-state `core-hours`). Holidays and 13:00 early closes from market-state `v0.2.0`; from `v0.4.0` a session name it does not know reads closed |
-| Base Sepolia deployment | **redeployed 2026-11-11 with the stock-aware pool** (Codex r8 approved): factory, hook, swap router, registries, and the five B20 demo stocks listed again (see below); sZM, sDELL, sEBAY and sSMCI were added on 11-20 and sIBM on 11-26 for the scheduled summonings. Rounds on it: sGME filled 11-11, then went through a 2:1 split, `realign` and the LP unwind (11-12); sAMC's first round expired and was refunded, and a second was opened and pledged to by a smart wallet with no ETH (sponsored, 11-12); sRDDT, sSOFI and sRIVN filled at the 11-12 summoning (for the demo video: sRDDT traded, halted and unwound; sSOFI split 2:1 and realigned; sRIVN traded after the close and unwound); sZM filled at the first scheduled summoning (11-24), sDELL at the second (12-01) |
+| Base Sepolia deployment | **redeployed 2026-11-11 with the stock-aware pool** (Codex r8 approved): factory, hook, swap router, registries, and the five B20 demo stocks listed again (see below); sZM, sDELL, sEBAY and sSMCI were added on 11-20 and sIBM on 11-26 for the scheduled summonings. Rounds on it: sGME filled 11-11, then went through a 2:1 split, `realign` and the LP unwind (11-12); sAMC's first round expired and was refunded, and a second was opened and pledged to by a smart wallet with no ETH (sponsored, 11-12); sRDDT, sSOFI and sRIVN filled at the 11-12 summoning (for the demo video: sRDDT traded, halted and unwound; sSOFI split 2:1 and realigned; sRIVN traded after the close and unwound); sZM filled at the first scheduled summoning (11-24), sDELL at the second (12-01), sEBAY at the third (12-08, after the 12-03 attempt stopped with no price); sSMCI's round was pledged in full on 12-10 but refused to start on a price it could not trust |
 | Guard (`ts/guard.ts`) | done: Nasdaq Trader halts (once a minute) and, for guard pricing, the HIP-3 oracle price from Hyperliquid's chain. At the close it records each stock as closed once, then writes nothing until the open. It refuses to start if the installed market-state does not read a weekend and the first 15 minutes as closed (a stale v0.2.0 build once read the session as always open, so swaps after the close paid 0.30%). `npm run guard -- --quote GME` prints the price it would post and writes nothing |
 | End-to-end fill on Base Sepolia (`ts/e2e.ts`) | **first fill done 2026-11-10 (ET), sGME**: three demo backers pledged 300 tUSDC, the auction started, and the demo filler filled at a $25.115 reference (the HIP-3 oracle price the guard posted), 6 bp under it; the Uniswap v4 pool was seeded and every backer claimed. [pledge](https://sepolia.basescan.org/tx/0x3dbe7c7ad11fdd223ddeab48fbc05393fa85a334a9a2b7ed7054433b7cd7a60c) · [auction start](https://sepolia.basescan.org/tx/0x4b5831f2ca5fc62b8695315ca29670eb433421307826bad32aef927df572bb9a) · [fill](https://sepolia.basescan.org/tx/0xb71b8eb7f4cf16fd1bb060b11247b29741a0caf7151036d79965f09497ffb9eb) · [claim](https://sepolia.basescan.org/tx/0xda9dddb16b677e784f2d4bd6868c5e01fefbd6b699f63f7cc8d36d9e75b3b5dc). **Second fill 2026-11-11 (ET), on the redeployed contracts**: sGME again, at a $25.445 reference, 6 bp under it ([open](https://sepolia.basescan.org/tx/0x6f720a4b1dcc759878dcdcdd3e38674a4757bcaa4be5a94abe04fa2d9737f14f) · [auction start](https://sepolia.basescan.org/tx/0x0f3abf7c6f71df87c76b856317ea030481742736ba3772a5ea1d80c3fc745206) · [fill](https://sepolia.basescan.org/tx/0xf46f8fa76f4306ab0bd1eae738b26c4d5e13cc65b9f44ef65ce9990602c52e9a) · [claim](https://sepolia.basescan.org/tx/0xa03085d3b475d0f69be5a66fb3b4e1e99303fbf2f1e102f61f5a8db875196f94)). It picks up the stock's open round wherever it stands, so pledges made from the web page count. On a Pyth listing it moves to a later price band only when Pyth printed nothing in the one it tried. Weekdays 09:45–15:35 ET |
 | Scheduled summoning (`.github/workflows/summon.yml`, `web/worker/dispatch.ts`) | built 2026-11-19, **first fill with no one at the keyboard 2026-11-24 (ET), sZM**: on Tuesdays and Thursdays a GitHub Actions job takes the next demo stock not yet summoned, has the demo backers pledge it to its target, runs the guard, and at 10:00 New York starts the auction and fills it (ref $88.95, [fill](https://sepolia.basescan.org/tx/0xe8b61ac1c79dc74b4cb25ddbd49e372e0dab45cc22d791ddeae5cabe91bd2708)). GitHub's schedule is no clock (it fired nine hours late on 11-19, and 8.5 hours late on 11-27), so the site's Worker also starts the job 15 and 10 minutes before each summoning; the 11-24 fill came from that start, and so did the second hands-free fill, **sDELL on 2026-12-01** (ref $338.25, [fill](https://sepolia.basescan.org/tx/0x224c3467c55de2faf7b87a66357cdbdfbbdf22d2303584a21d28819b4cee838c)); the 11-30 schedule fired 9 to 12 hours late again. e2e reads the chain before any write (inside the window, nothing filled in the last 12 h), so a late or second start summons nothing (on 12-01 the Worker's second start did exactly that, and on 12-02 Tuesday's schedule woke a day late, twice, and summoned nothing). A `record` job films each summoning from the page (served by a local wrangler, since the site refuses GitHub's US runners) as a run artifact. On 12-03 sEBAY's round opened and was pledged in full, but the guard posted no price (the halts feed carried `KCA=`, which market-state v0.4.1 refused; fixed upstream in v0.4.2), so e2e stopped before the auction and nothing filled; that round expires 12-06. With v0.4.2, **sEBAY filled hands-free on 2026-12-08** in a new round (the Worker's start; ref $109.06, [fill](https://sepolia.basescan.org/tx/0x90ce3ec1fcce024017ae9e47e8d103da74fa7429518932f1512e067a64bf0341)), and the `record` job filmed it from funded to the first trades. On 12-10 sSMCI's round was pledged in full but did not start: the guard's price for SMCI carried a confidence of about 80 bp (half the impact spread of the HIP-3 book it read), over the rounds' 50 bp limit, so `startAuction` reverted with `PythConfTooWide` and e2e stopped, as built. Nothing filled; the limit is the fill rule working |
@@ -154,13 +156,17 @@ checks these policies before every fill and claim.
 
 Reproduce them with `python3 scripts/count_b20.py`. It reads public APIs and needs no keys.
 
-| | 2026-11-07 | 2026-11-21 | 2026-11-25 | 2026-12-02 | 2026-12-04 |
-|---|---|---|---|---|---|
-| B20 tokenized stocks registered | 298 | 415 | 425 | 435 | 478 |
-| minted (supply > 0) | 71 | 90 | 138 | 173 | 236 |
-| never minted | 227 | 325 | 287 | 262 | 242 |
-| with a Pyth US equity feed | 213 | 252 | 255 | 256 | 265 |
-| never minted, with a Pyth feed (Summon can open a round) | 154 | 175 | 141 | 122 | 81 |
+| | 2026-11-07 | 2026-11-21 | 2026-11-25 | 2026-12-02 | 2026-12-04 | 2026-12-12 |
+|---|---|---|---|---|---|---|
+| B20 tokenized stocks registered | 298 | 415 | 425 | 435 | 478 | 498 |
+| minted (supply > 0) | 71 | 90 | 138 | 173 | 236 | 236 |
+| never minted | 227 | 325 | 287 | 262 | 242 | 262 |
+| with a Pyth US equity feed | 213 | 252 | 255 | 256 | 265 | 269 |
+| never minted, with a Pyth feed (Summon can open a round) | 154 | 175 | 141 | 122 | 81 | 85 |
+| trading: Base pools hold $10K or more (`scripts/snapshot.py`, same day) | | | 57 | 53 | 39 | |
+
+The site, the video and the post use the 12-04 snapshot (`web/public/b20.json`). From 12-04 to 12-12, 20 more stocks
+were registered and none was minted.
 
 The same stocks elsewhere (read 2026-11-08 from public sources, no keys). Of the 227 never minted on B20 then:
 - 80 are stock tokens on Robinhood Chain (212 tokens from its `StockFactory`
@@ -171,7 +177,8 @@ The same stocks elsewhere (read 2026-11-08 from public sources, no keys). Of the
 - 164 are listed as xStocks (`api.backed.fi`). Backed lists 1,533 tokens, so a listing alone is not
   evidence of demand.
 
-GME shows the gap on Base itself. Coinbase's GMEc is minted but has no pool, and Backed's older bGME on
+GME showed the gap on Base itself. On 11-08 Coinbase's GMEc was minted but had no pool (by 12-04 its Base pools
+held about $105K), and Backed's older bGME on
 Base ([`0x7212…2323`](https://basescan.org/address/0x7212088a11b4d8f6fc90fbb3dfe793b45dd72323)) has a
 total supply of 0, while bNVDA has about 7,063.
 
