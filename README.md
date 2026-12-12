@@ -16,6 +16,47 @@ filled with no one at the keyboard, at 10:00 New York on a summoning day: sZM on
 sEBAY on 12-08 ([fill](https://sepolia.basescan.org/tx/0x90ce3ec1fcce024017ae9e47e8d103da74fa7429518932f1512e067a64bf0341)).
 On 12-10 sSMCI's round refused to start on a price it could not trust (see "Known limits").
 
+## How it works
+
+```mermaid
+flowchart TD
+  A["1 · Anyone signs for a stock<br/>free: no gas, no money moves"] -->|"past $250 in signatures"| B["2 · Its round opens:<br/>backers pledge USDC up to the target"]
+  B --> D{"3 · Tue/Thu, 10:00 New York<br/>US market open? stock not halted?<br/>price fresh and tight? no split pending?"}
+  D -->|"all yes"| E["Any holder of the stock token fills<br/>at the live price + at most 1%"]
+  D -->|"any no"| W["Nothing fills; it waits"]
+  B -.->|"no fill by the deadline"| R["Every pledge refunded"]
+  E --> F["4 · The round creates the stock's Uniswap v4 pool<br/>and the backers own it"]
+  F --> G["The hook knows the market:<br/>halt → swaps stop · split → stop, anyone realigns<br/>after the close → 1.00% fee"]
+  classDef go fill:#0e4a3b,stroke:#0e4a3b,color:#ffffff
+  classDef stop fill:#f6e7e7,stroke:#a4161a,color:#5c0d10
+  class A,B,E,F,G go
+  class W,R stop
+  classDef check fill:#ecf0ec,stroke:#0e4a3b,color:#0e4a3b
+  class D check
+```
+
+## See it (Base Sepolia, every transaction real)
+
+| | |
+|---|---|
+| ![The register](docs/img/register.jpg) **1. The register** (live page): 242 of 478 never issued, 197 issued with no pool, 39 trading. Anyone signs for the stock they want. | ![A round being pledged](docs/img/pledge.jpg) **2. The round**: backers pledge test USDC up to the target; the worst price (+1.00%) is shown before anyone commits. |
+| ![The 12-08 auction](docs/img/auction.jpg) **3. The auction** (sEBAY, 2026-12-08, no one at the keyboard): the spread rises each second until a holder fills. | ![Filled, trading](docs/img/filled.jpg) **4. Filled** at $109.06; the round opened the stock's Uniswap v4 pool, owned by its backers, trading at 0.30%. |
+| ![A halt stops the pool](docs/img/halt.jpg) **A halt**: the hook refuses every swap until the halt lifts. | ![A split](docs/img/split.jpg) **A 2:1 split**: the pool stops; anyone can realign it to the new ratio, so no one trades on a stale price. |
+
+Video, 2 minutes, with voice: [youtu.be/EbVunjWdjHs](https://youtu.be/EbVunjWdjHs).
+
+## Proof: three summonings with no one at the keyboard
+
+Started by a scheduled job at 10:00 New York, filled at the live price, each opening a pool its backers own.
+
+| Date (ET) | Demo stock | Reference price | Fill |
+|---|---|---|---|
+| 2026-11-24 | sZM | $88.95 | [tx](https://sepolia.basescan.org/tx/0xe8b61ac1c79dc74b4cb25ddbd49e372e0dab45cc22d791ddeae5cabe91bd2708) |
+| 2026-12-01 | sDELL | $338.25 | [tx](https://sepolia.basescan.org/tx/0x224c3467c55de2faf7b87a66357cdbdfbbdf22d2303584a21d28819b4cee838c) |
+| 2026-12-08 | sEBAY | $109.06 | [tx](https://sepolia.basescan.org/tx/0x90ce3ec1fcce024017ae9e47e8d103da74fa7429518932f1512e067a64bf0341) |
+
+## The design
+
 Summon is a primary-market primitive for tokenized stocks. Committed demand becomes a fill and a pool only
 when the stock's market conditions hold onchain. The round contract checks them at every auction start and
 fill, caps the price, refunds if nothing fills, and is the only thing that can create the stock's pool. It
