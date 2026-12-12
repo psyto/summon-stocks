@@ -4,7 +4,7 @@
 
 **Backers bring a stock onto Base.**
 
-**Try it: [summon.fabrknt.com](https://summon.fabrknt.com)** (Base Sepolia only, test USDC; signing an intent is free and needs no gas) · **[Demo video, 9 min](docs/demo/summon-demo.mp4)**
+**Try it: [summon.fabrknt.com](https://summon.fabrknt.com)** (Base Sepolia only, test USDC; signing an intent is free and needs no gas) · **[Video, 2 min](https://youtu.be/EbVunjWdjHs)** · [full demo, 9 min](docs/demo/summon-demo.mp4)
 
 Coinbase has registered 478 tokenized stocks (B20) on Base. 242 of them have never been minted (2026-12-04), and some
 that were minted (DJT, AMC, RIVN) have no pool to trade in.
@@ -57,6 +57,8 @@ session is closed.
 
 Built for Base's [Stocks Maxxing](https://www.base.org/stocksmaxxing) season (Programmable Stock Markets
 track). **Testnet only (Base Sepolia).** Mainnet data is only read and shown.
+
+**Video (2 min 12 s, with voice): [youtu.be/EbVunjWdjHs](https://youtu.be/EbVunjWdjHs)**: why Summon (478 stocks registered on Base, 39 with a pool you can trade in, 12-04), then the sign, the pledge, the hands-free 12-08 sEBAY fill and the hook, with English captions.
 
 **Demo video (9 min): [docs/demo/summon-demo.mp4](docs/demo/summon-demo.mp4).** The first 6 minutes were recorded from the page on
 2026-11-12 (ET), every transaction real on Base Sepolia: a signed intent opens a round, backers pledge, the
