@@ -6,6 +6,10 @@
 
 **Try it: [summon.fabrknt.com](https://summon.fabrknt.com)** (Base Sepolia only, test USDC; signing an intent is free and needs no gas) · **[Video, 2 min](https://youtu.be/EbVunjWdjHs)** · [full demo, 9 min](docs/demo/summon-demo.mp4)
 
+> **Status (2026-12-12):** submitted to Base's Stocks Maxxing season (Programmable Stock Markets). The scheduled
+> summonings are paused now that the season is over; the site, the register, the contracts and every past round stay up
+> on Base Sepolia.
+
 Coinbase has registered 478 tokenized stocks (B20) on Base, and only 39 have a Base pool of $10K or more to trade in
 (2026-12-04). 242 have never been minted, and most that were minted (DJT, AMC, RIVN among them) have no real pool.
 No token, no pool, no trades, so no demand anyone can see. Summon flips the order: backers commit first, and
