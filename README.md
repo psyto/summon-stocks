@@ -58,7 +58,7 @@ session is closed.
 Built for Base's [Stocks Maxxing](https://www.base.org/stocksmaxxing) season (Programmable Stock Markets
 track). **Testnet only (Base Sepolia).** Mainnet data is only read and shown.
 
-**Video (2 min 12 s, with voice): [youtu.be/EbVunjWdjHs](https://youtu.be/EbVunjWdjHs)**: why Summon (478 stocks registered on Base, 39 with a pool you can trade in, 12-04), then the sign, the pledge, the hands-free 12-08 sEBAY fill and the hook, with English captions.
+**Video (2 min 12 s, with voice): [youtu.be/EbVunjWdjHs](https://youtu.be/EbVunjWdjHs)**: why Summon (478 stocks registered on Base, 39 with a pool you can trade in, 12-04), then the sign, the pledge, the hands-free 12-08 sEBAY fill and the hook.
 
 **Demo video (9 min): [docs/demo/summon-demo.mp4](docs/demo/summon-demo.mp4).** The first 6 minutes were recorded from the page on
 2026-11-12 (ET), every transaction real on Base Sepolia: a signed intent opens a round, backers pledge, the
